@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinity Nexus Core — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="CORE_DATA" class="mod-core">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#componentes">
+            <i class="fas fa-microchip"></i>
+            <span>Componentes</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#upgrades">
+            <i class="fas fa-arrow-up"></i>
+            <span>Upgrades</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#utilidades">
+            <i class="fas fa-toolbox"></i>
+            <span>Utilidades</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#blocos">
+            <i class="fas fa-cube"></i>
+            <span>Blocos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#dados">
+            <i class="fas fa-database"></i>
+            <span>Data Components</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#api">
+            <i class="fas fa-code"></i>
+            <span>API</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#integracao">
+            <i class="fas fa-diagram-project"></i>
+            <span>Integração</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#tags">
+            <i class="fas fa-tags"></i>
+            <span>Tags</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Biblioteca</span>
+          <h2 class="mod-title">CORE</h2>
+          <p>Infinity Nexus Core é a biblioteca compartilhada dos mods Infinity Nexus. Ela fornece componentes,
+            upgrades, Linking Tool, data components, tags e a API de máquinas, inventário, energia, fluidos e GUI.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/core/items/infinity_component.png" alt="Infinity Nexus Core">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+
+        <div class="card-grid">
+          <article class="wiki-card">
+            <h3>Biblioteca compartilhada</h3>
+            <p>O <strong>Core</strong> não é um mod de máquinas: ele é a base usada pelos demais mods do Infinity
+              Nexus. Os itens e classes daqui evitam que cada addon reimplemente componentes, upgrades, slots e
+              helpers de automação.</p>
+            <p>Na prática, o Core define o <strong>tier</strong> das máquinas, instala upgrades, calcula progresso e
+              consumo de energia e oferece widgets padronizados para as interfaces.</p>
+          </article>
+
+          <article class="wiki-card">
+            <h3>O que você encontra no jogo</h3>
+            <ul>
+              <li><strong>9 componentes</strong>, do Redstone Component ao Ancestral Component.</li>
+              <li><strong>4 upgrades</strong>: Speed, Strength, Muffler e Pusher.</li>
+              <li><strong>Linking Tool</strong> para conectar inventários sem cabos.</li>
+              <li><strong>Guia in-game</strong> quando o GuideME está instalado.</li>
+              <li><strong>3 blocos</strong> utilitários: fake stone, fake grass block e fake dirt.</li>
+            </ul>
+          </article>
+
+          <article class="wiki-card">
+            <h3>Para addons</h3>
+            <p>O Core expõe <code>RestrictedItemStackHandler</code>, slots especializados, <code>ModUtils</code>,
+              <code>ProgressUtils</code>, <code>EnergyUtils</code>, <code>FluidUtils</code>, renderizadores de GUI,
+              fake player e tags de componente.</p>
+            <p>Se você está criando uma máquina para o Infinity Nexus, comece pela seção <a href="#api">API</a> e
+              depois veja o <a href="#integracao">fluxo de integração</a>.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Componentes (renderizado a partir de CORE_DATA) -->
+      <section id="componentes"></section>
+
+      <!-- Upgrades (renderizado a partir de CORE_DATA) -->
+      <section id="upgrades"></section>
+
+      <!-- Utilidades (renderizado a partir de CORE_DATA) -->
+      <section id="utilidades"></section>
+
+      <!-- Blocos -->
+      <section id="blocos">
+        <div class="section-title">
+          <i class="fas fa-cube"></i> BLOCOS
+        </div>
+        <div class="wiki-card">
+          <h3>Blocos utilitários</h3>
+          <p>O Core registra três blocos reais, todos com BlockItem e sem comportamento especial. O prefixo
+            <code>fake_</code> é apenas nomenclatura; os modelos de pedra e terra reaproveitam texturas vanilla.</p>
+          <div id="block-table"></div>
+        </div>
+      </section>
+
+      <!-- Data components -->
+      <section id="dados">
+        <div class="section-title">
+          <i class="fas fa-database"></i> DATA COMPONENTS
+        </div>
+        <div class="wiki-card">
+          <h3>Dados persistentes</h3>
+          <p>O Core registra quatro data components. Eles guardam estado dos itens sem precisar de NBT manual e são
+            lidos pelas classes de componente, upgrade e Linking Tool.</p>
+          <div id="data-component-table"></div>
+        </div>
+      </section>
+
+      <!-- API -->
+      <section id="api">
+        <div class="section-title">
+          <i class="fas fa-code"></i> API PARA ADDONS
+        </div>
+        <div class="wiki-card">
+          <h3>Classes compartilhadas</h3>
+          <p>As classes abaixo são a superfície pública usada pelos mods do Infinity Nexus. Os pacotes partem de
+            <code>com.Infinity.Nexus.Core</code>.</p>
+        </div>
+        <div class="core-stack" id="api-groups"></div>
+      </section>
+
+      <!-- Integração -->
+      <section id="integracao">
+        <div class="section-title">
+          <i class="fas fa-diagram-project"></i> INTEGRAÇÃO
+        </div>
+        <div class="core-stack" id="integration-content"></div>
+      </section>
+
+      <!-- Tags -->
+      <section id="tags">
+        <div class="section-title">
+          <i class="fas fa-tags"></i> TAGS
+        </div>
+        <div class="wiki-card">
+          <h3>Tags de componente</h3>
+          <p>As tags são inclusivas: <code>up_N</code> aceita o componente de tier N e todos os superiores. Use
+            <code>ModTags.Items.UP_1</code> até <code>ModTags.Items.UP_9</code> em receitas, datapacks e lógica de
+            addons.</p>
+          <div id="tag-table"></div>
+        </div>
+      </section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="core-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="core-render.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/accordion.js"></script>
+</body>
+
+</html>

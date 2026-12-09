@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Essentials — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="ESSENTIALS_DATA" class="mod-essentials">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <div class="sidebar-search">
+        <i class="fas fa-search" aria-hidden="true"></i>
+        <input type="search" id="module-search" placeholder="Pesquisar módulo..." aria-label="Pesquisar módulo"
+          autocomplete="off">
+      </div>
+
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list" id="module-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="homes">
+            <i class="fas fa-house"></i>
+            <span>Homes</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="warps">
+            <i class="fas fa-signs-post"></i>
+            <span>Warps</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="back">
+            <i class="fas fa-rotate-left"></i>
+            <span>Back</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="kits">
+            <i class="fas fa-box-open"></i>
+            <span>Kits</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="fly">
+            <i class="fas fa-feather"></i>
+            <span>Fly</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="path">
+            <i class="fas fa-route"></i>
+            <span>Path</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="chat">
+            <i class="fas fa-comments"></i>
+            <span>Chat</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="tab">
+            <i class="fas fa-table-columns"></i>
+            <span>Tab</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="messages">
+            <i class="fas fa-bullhorn"></i>
+            <span>Messages</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="tickets">
+            <i class="fas fa-ticket"></i>
+            <span>Tickets</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="economy">
+            <i class="fas fa-coins"></i>
+            <span>Economy</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="shop">
+            <i class="fas fa-store"></i>
+            <span>Shop</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="crates">
+            <i class="fas fa-gift"></i>
+            <span>Crates</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="ore">
+            <i class="fas fa-gem"></i>
+            <span>Ore</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="clan">
+            <i class="fas fa-users"></i>
+            <span>Clan</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="rank">
+            <i class="fas fa-medal"></i>
+            <span>Rank</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="vote">
+            <i class="fas fa-check-to-slot"></i>
+            <span>Vote</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="vip">
+            <i class="fas fa-crown"></i>
+            <span>VIP</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="missoes">
+            <i class="fas fa-scroll"></i>
+            <span>Missões</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="protect">
+            <i class="fas fa-shield-halved"></i>
+            <span>Protect</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="lag">
+            <i class="fas fa-broom"></i>
+            <span>Lag</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="mobs">
+            <i class="fas fa-paw"></i>
+            <span>Mobs</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="holograms">
+            <i class="fas fa-comment-dots"></i>
+            <span>Holograms</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="gui">
+            <i class="fas fa-window-restore"></i>
+            <span>GUI</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="commandblocks">
+            <i class="fas fa-terminal"></i>
+            <span>Command Blocks</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="extras">
+            <i class="fas fa-road"></i>
+            <span>Extras</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="restart">
+            <i class="fas fa-power-off"></i>
+            <span>Restart</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="vote_restart">
+            <i class="fas fa-arrows-rotate"></i>
+            <span>Vote Restart</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="vote_skipnight">
+            <i class="fas fa-moon"></i>
+            <span>Vote Skipnight</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="login">
+            <i class="fas fa-key"></i>
+            <span>Login</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulo" data-module="permissions">
+            <i class="fas fa-user-shield"></i>
+            <span>Permissions</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+        <li class="sidebar-empty" id="module-empty" hidden>Nenhum módulo encontrado.</li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Utilidades</span>
+          <h2 class="mod-title">ESSENTIALS</h2>
+          <p>Infinity Nexus Essentials — conjunto de módulos de administração, economia, comunicação e
+            qualidade de vida para servidores. Selecione um módulo na barra lateral.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/icon.png" alt="Infinity Nexus Essentials">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Infinity Nexus Essentials</h3>
+          <p>O <strong>Essentials</strong> reúne módulos independentes para administrar o servidor, como
+            teletransporte, economia, comunicação, proteção, permissões e utilidades de construção.</p>
+          <p>Cada módulo tem sua própria configuração e pode ser ativado ou desativado separadamente. Esta página
+            é o esqueleto da documentação e será preenchida aos poucos.</p>
+        </div>
+      </section>
+
+      <!-- Busca de módulos -->
+      <section id="busca" class="module-search-section">
+        <div class="module-search">
+          <i class="fas fa-search" aria-hidden="true"></i>
+          <input type="search" id="module-search-main" placeholder="Pesquisar no conteúdo dos módulos..."
+            aria-label="Pesquisar no conteúdo dos módulos" autocomplete="off">
+        </div>
+        <div class="module-search-results" id="module-search-results" hidden></div>
+      </section>
+
+      <!-- Categoria única: preenchida com os dados do módulo selecionado no sidebar -->
+      <section id="modulo"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="essentials-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="essentials-render.js"></script>
+</body>
+
+</html>

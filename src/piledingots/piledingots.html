@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Piled Ingots — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="PILEDINGOTS_DATA" class="mod-piledingots">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#como-usar">
+            <i class="fas fa-hand-pointer"></i>
+            <span>Como usar</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#blocos">
+            <i class="fas fa-cubes"></i>
+            <span>Blocos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#compatibilidade">
+            <i class="fas fa-plug"></i>
+            <span>Compatibilidade</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#cache">
+            <i class="fas fa-palette"></i>
+            <span>Cache de cores</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Armazenamento</span>
+          <h2 class="mod-title">PILED INGOTS</h2>
+          <p>Pilhas de lingotes no estilo TFC: coloque, empilhe e retire lingotes no mundo, até 64 por pilha, com
+            coloração automática por metal e suporte a JEI e Jade.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/piledingots/logo.png" alt="Piled Ingots">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Piled Ingots</h3>
+          <p>O <strong>Piled Ingots</strong> adiciona um bloco de <strong>pilha de lingotes</strong> inspirado no
+            <strong>TFC</strong>. Em vez de guardar lingotes em baús, você os empilha diretamente no mundo como
+            decoração funcional.</p>
+          <p>Qualquer item da tag <code>c:ingots</code> pode ser usado — de ferro e ouro a cobre, netherite e ligas de
+            outros mods. Cada pilha guarda até <strong>64 lingotes</strong>, em camadas de 8, e a renderização tinge
+            uma textura base com a cor média do lingote colocado.</p>
+          <p>É um mod leve, sem dependências obrigatórias, pensado para servidores e packs que querem armazenamento
+            decorativo de metais com integração opcional a JEI e Jade.</p>
+        </div>
+      </section>
+
+      <!-- Como usar -->
+      <section id="como-usar">
+        <div class="section-title">
+          <i class="fas fa-hand-pointer"></i> COMO USAR
+        </div>
+
+        <div class="wiki-card">
+          <h3>Colocar e empilhar</h3>
+          <ul>
+            <li><strong>Shift + Clique direito</strong> com um lingote na mão cria uma nova pilha sobre um bloco
+              sólido (ou empilha em cima de uma pilha existente).</li>
+            <li>Ao clicar em qualquer <strong>face lateral</strong> de uma pilha com Shift, o lingote é adicionado à
+              pilha.</li>
+            <li>Se a pilha estiver cheia (64), o lingote vai para a pilha logo acima, iniciando uma nova.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Retirar e quebrar</h3>
+          <ul>
+            <li><strong>Clique direito</strong> (sem Shift) remove o <strong>lingote do topo</strong>, devolvendo-o ao
+              inventário.</li>
+            <li>Quebrar o bloco devolve <strong>todos os lingotes</strong> guardados na pilha.</li>
+            <li>No modo criativo, retirar um lingote não o entrega ao jogador; quebrar ainda devolve os itens.</li>
+            <li>A pilha é destruída se o bloco de apoio for removido.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Capacidade e suporte</h3>
+          <p>Cada pilha comporta <strong>64 lingotes</strong>, exibidos em camadas de 8. As camadas ímpares são
+            rotacionadas em 90° para dar o visual de pilha cruzada. A pilha precisa de um bloco sólido (ou de outra
+            pilha) abaixo para permanecer no lugar.</p>
+        </div>
+      </section>
+
+      <!-- Blocos: renderizado a partir de PILEDINGOTS_DATA.sections -->
+      <section id="blocos"></section>
+
+      <!-- Compatibilidade -->
+      <section id="compatibilidade">
+        <div class="section-title">
+          <i class="fas fa-plug"></i> COMPATIBILIDADE
+        </div>
+        <div class="wiki-card">
+          <h3>Integrações opcionais</h3>
+          <ul>
+            <li><strong>JEI</strong>: mostra as informações de uso ao passar o mouse sobre qualquer lingote — como
+              colocar, remover e a capacidade de cada pilha.</li>
+            <li><strong>Jade</strong>: exibe no overlay o total de lingotes na pilha e quanto de cada tipo está
+              guardado.</li>
+            <li><strong>Tags</strong>: usa a tag <code>c:ingots</code>, então funcionam lingotes de outros mods que
+              sigam a convenção.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Cache de cores -->
+      <section id="cache">
+        <div class="section-title">
+          <i class="fas fa-palette"></i> CACHE DE CORES
+        </div>
+        <div class="wiki-card">
+          <h3>Coloração dos lingotes</h3>
+          <p>Para tingir uma textura base com a cor de cada metal, o mod calcula a cor média do lingote (usando a
+            textura do bloco de metal correspondente quando disponível) e guarda o resultado em cache no cliente.</p>
+          <p>O cache fica em <code>config/piled_ingots/ingot_colors.json</code> e é atualizado automaticamente. Ele
+            evita recalcular a cor de cada lingote a cada renderização.</p>
+          <ul>
+            <li><strong>Versão</strong>: controla o formato do cache; se mudar, o arquivo é recalculado.</li>
+            <li><strong>colors</strong>: mapa de ID do item para a cor ARGB em hexadecimal.</li>
+          </ul>
+          <p>Se um lingote aparecer com cor estranha depois de trocar de resource pack, apague o arquivo para forçar o
+            recálculo.</p>
+        </div>
+      </section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="piledingots-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="piledingots-render.js"></script>
+  <script src="../global/entry-hover.js"></script>
+</body>
+
+</html>

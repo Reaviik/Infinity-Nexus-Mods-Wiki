@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Steve's Carts — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="STEVECARTS_DATA" class="mod-stevecarts">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#mecanicas">
+            <i class="fas fa-gears"></i>
+            <span>Mecânicas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulos">
+            <i class="fas fa-puzzle-piece"></i>
+            <span>Módulos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#maquinas">
+            <i class="fas fa-industry"></i>
+            <span>Máquinas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#blocos">
+            <i class="fas fa-cube"></i>
+            <span>Blocos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#upgrades">
+            <i class="fas fa-arrow-up"></i>
+            <span>Upgrades</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#itens">
+            <i class="fas fa-gem"></i>
+            <span>Itens</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#config">
+            <i class="fas fa-sliders"></i>
+            <span>Config</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Tecnologia</span>
+          <h2 class="mod-title">STEVE'S CARTS</h2>
+          <p>Steve's Carts ReTracked — carrinhos modulares montados a partir de carcaças, motores, ferramentas,
+            armazenamento e addons. Monte, automatize e coloque o carrinho nos trilhos.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/stevecarts/logo.png" alt="Steve's Carts">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Steve's Carts ReTracked</h3>
+          <p>O <strong>Steve's Carts</strong> adiciona <strong>carrinhos de mina modulares</strong>. Em vez de craftar
+            um carrinho pronto, você monta o seu combinando módulos: uma <strong>carcaça</strong>, motores,
+            ferramentas, anexos, armazenamento e addons.</p>
+          <p>A montagem é feita no <strong>Montador de Carrinho</strong>, que consome combustível e leva mais ou menos
+            tempo conforme a configuração e os upgrades instalados. Cada carcaça define a <strong>capacidade
+              modular</strong> em pontos, o número de motores e addons e a complexidade máxima por módulo.</p>
+          <p>Com os módulos certos o carrinho minera, corta madeira, planta e colhe, coloca trilhos, atira, carrega
+            chunks, gerencia baús e tanques e muito mais. O mod também inclui <strong>detectores</strong>,
+            <strong>trilhos especiais</strong> e máquinas de automação de carga e fluidos.
+          </p>
+          <p class="group-desc" style="margin-top: 0.6rem;"><strong>Nota:</strong> este port não adiciona receitas para
+            módulos — as receitas existentes cobrem blocos, upgrades, componentes e o carrinho modular.</p>
+        </div>
+      </section>
+
+      <!-- Mecânicas -->
+      <section id="mecanicas">
+        <div class="section-title">
+          <i class="fas fa-gears"></i> MECÂNICAS
+        </div>
+
+        <div class="wiki-card">
+          <h3>Como montar o carrinho</h3>
+          <p>Instale a <strong>carcaça</strong>, os <strong>motores</strong>, a <strong>ferramenta</strong>, os
+            <strong>anexos</strong>, o <strong>armazenamento</strong> e os <strong>addons</strong> no Montador de
+            Carrinho e abasteça com combustível. A saída do montador recebe o carrinho pronto.
+          </p>
+          <ul>
+            <li><strong>Carcaça</strong>: define a capacidade modular, motores, addons, complexidade máxima e consumo
+              em movimento.</li>
+            <li><strong>Motores</strong>: geram energia. Ficam atrás, no topo ou nas laterais, conforme o modelo.</li>
+            <li><strong>Ferramentas</strong>: vão na frente e executam a função principal (minerar, cortar, colher).
+            </li>
+            <li><strong>Anexos</strong>: assentos, atiradores, colocadores de trilhos, regadores e construtores.</li>
+            <li><strong>Armazenamento</strong>: baús e tanques que guardam itens e fluidos.</li>
+            <li><strong>Addons</strong>: utilitários, detectores de alvo, projéteis, controle e automação.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Complexidade e capacidade</h3>
+          <p>Cada módulo possui uma <strong>complexidade</strong> (custo em pontos). A soma dos módulos não pode passar
+            da <strong>capacidade modular</strong> da carcaça, e nenhum módulo pode exceder a
+            <strong>complexidade máxima por módulo</strong> daquela carcaça.
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>Carcaça</th>
+                <th>Capacidade</th>
+                <th>Motores</th>
+                <th>Addons</th>
+                <th>Complexidade máx.</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Madeira</td>
+                <td>50</td>
+                <td>1</td>
+                <td>0</td>
+                <td>15</td>
+              </tr>
+              <tr>
+                <td>Porco Mecânico</td>
+                <td>150</td>
+                <td>2</td>
+                <td>4</td>
+                <td>50</td>
+              </tr>
+              <tr>
+                <td>Padrão</td>
+                <td>200</td>
+                <td>3</td>
+                <td>6</td>
+                <td>50</td>
+              </tr>
+              <tr>
+                <td>Reforçada</td>
+                <td>500</td>
+                <td>5</td>
+                <td>12</td>
+                <td>150</td>
+              </tr>
+              <tr>
+                <td>Galgadoriana</td>
+                <td>1.000</td>
+                <td>5</td>
+                <td>12</td>
+                <td>150</td>
+              </tr>
+              <tr>
+                <td>Criativa</td>
+                <td>10.000</td>
+                <td>5</td>
+                <td>12</td>
+                <td>150</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Automação e controle</h3>
+          <ul>
+            <li>Use o <strong>Gerenciador de Carga</strong> e o <strong>Gerenciador de Fluidos</strong> para mover
+              itens e líquidos entre o carrinho e inventários/tanques.</li>
+            <li>O <strong>Distribuidor Externo</strong> roteia itens e fluidos para os seis lados.</li>
+            <li>O <strong>Alterador de Módulos</strong> liga e desliga módulos quando o carrinho passa.</li>
+            <li><strong>Detectores</strong> avaliam condições e emitem redstone, param ou liberam o carrinho.</li>
+            <li><strong>Upgrades</strong> no montador aceleram a montagem, reduzem custo ou habilitam reciclagem.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Módulos -->
+      <section id="modulos">
+        <div class="section-title">
+          <i class="fas fa-puzzle-piece"></i> MÓDULOS
+        </div>
+        <p class="group-desc">Passe o mouse sobre um módulo para ver a descrição, todos os atributos e o ID. Módulos são
+          itens com a chave de tradução <code>module.stevescarts.*</code>.</p>
+      </section>
+
+      <!-- Máquinas -->
+      <section id="maquinas">
+        <div class="section-title">
+          <i class="fas fa-industry"></i> MÁQUINAS
+        </div>
+      </section>
+
+      <!-- Blocos -->
+      <section id="blocos">
+        <div class="section-title">
+          <i class="fas fa-cube"></i> BLOCOS
+        </div>
+      </section>
+
+      <!-- Upgrades -->
+      <section id="upgrades">
+        <div class="section-title">
+          <i class="fas fa-arrow-up"></i> UPGRADES
+        </div>
+      </section>
+
+      <!-- Itens -->
+      <section id="itens">
+        <div class="section-title">
+          <i class="fas fa-gem"></i> ITENS
+        </div>
+      </section>
+
+      <!-- Config: renderizado a partir de STEVECARTS_DATA.config / configCode -->
+      <section id="config" data-config-source="STEVECARTS_DATA"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="stevecarts-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="stevecarts-render.js"></script>
+  <script src="../global/carousel.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/config-render.js"></script>
+  <script src="../global/accordion.js"></script>
+</body>
+
+</html>

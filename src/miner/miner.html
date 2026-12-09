@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miner — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="MINER_DATA">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#mecanicas">
+            <i class="fas fa-gears"></i>
+            <span>Mecânicas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#blocos">
+            <i class="fas fa-cube"></i>
+            <span>Blocos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#itens">
+            <i class="fas fa-gem"></i>
+            <span>Itens</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#maquinas">
+            <i class="fas fa-industry"></i>
+            <span>Máquinas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#comandos">
+            <i class="fas fa-terminal"></i>
+            <span>Comandos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#config">
+            <i class="fas fa-sliders"></i>
+            <span>Config</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#datapack">
+            <i class="fas fa-file-code"></i>
+            <span>Datapack</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Recursos</span>
+          <h2 class="mod-title">MINER</h2>
+          <p>Infinity Nexus Miner — mineração automática multibloco. Monte a estrutura, instale um componente e
+            abasteça com energia ou combustível para extrair minérios continuamente.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/miner/logo.png" alt="Miner">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Infinity Nexus Miner</h3>
+          <p>O <strong>Miner</strong> é o mod de mineração automática do Infinity Nexus. Ele adiciona uma
+            <strong>mineradora multibloco</strong> e uma versão <strong>compacta</strong> de fim de jogo, capazes de
+            extrair minérios sozinhas usando energia e um <strong>componente</strong> de nível.
+          </p>
+          <p>Para funcionar, a mineradora precisa de três coisas: a <strong>estrutura</strong> montada ao redor,
+            um <strong>componente</strong> instalado e <strong>energia</strong> (ou combustível sólido). Quanto maior o
+            nível do componente, maior a estrutura exigida e melhores os minérios disponíveis.</p>
+          <p>O mod também integra com <strong>JEI</strong> e <strong>Jade</strong> e possui automação por faces
+            (hopper, cabos e pipes).</p>
+        </div>
+      </section>
+
+      <!-- Galeria de imagens do mod -->
+      <div class="carousel" data-carousel-source="MINER_DATA" data-carousel-label="Galeria de imagens do mod"></div>
+
+      <!-- Visualizador 3D de estruturas (.nbt) -->
+      <section id="estrutura-3d">
+        <div class="section-title">
+          <i class="fas fa-cubes"></i> ESTRUTURA 3D
+        </div>
+        <p class="group-desc">Arraste para girar, use o scroll para dar zoom e passe o mouse sobre um bloco para ver o
+          nome.</p>
+        <div class="struct-viewer" id="miner-structure" data-height="460"></div>
+      </section>
+
+      <!-- Mecânicas -->
+      <section id="mecanicas">
+        <div class="section-title">
+          <i class="fas fa-gears"></i> MECÂNICAS
+        </div>
+
+        <div class="wiki-card">
+          <h3>Montagem da estrutura</h3>
+          <p>Coloque a mineradora na <strong>altura correta em relação ao solo</strong> (dependendo do nível do
+            componente) e clique no botão <strong>"A"</strong> no canto superior direito da interface para montar a
+            estrutura automaticamente. A estrutura precisa estar encostada na mineradora para ser reconhecida.</p>
+
+          <div class="subheading">Níveis de componente e estrutura</div>
+          <table>
+            <thead>
+              <tr>
+                <th>Nível</th>
+                <th>Componente</th>
+                <th>Estrutura</th>
+                <th>Altura</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Redstone</td>
+                <td>Estrutura de Madeira</td>
+                <td>5°</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Básico</td>
+                <td>Estrutura de Pedra</td>
+                <td>5°</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Reforçado</td>
+                <td>Estrutura de Cobre</td>
+                <td>7°</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Lógico</td>
+                <td>Estrutura de Ferro</td>
+                <td>7°</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Avançado</td>
+                <td>Estrutura de Ouro</td>
+                <td>9°</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>Refinado</td>
+                <td>Estrutura de Quartzo</td>
+                <td>9°</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>Integral</td>
+                <td>Estrutura de Diamante</td>
+                <td>11°</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>Infinito</td>
+                <td>Estrutura de Esmeralda</td>
+                <td>11°</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>Ancestral</td>
+                <td>Estrutura de Netherite</td>
+                <td>11°</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Energia e combustível</h3>
+          <ul>
+            <li><strong>Capacidade de energia</strong> padrão: 150.000 FE (configurável).</li>
+            <li><strong>Transferência</strong> padrão: 100.000 FE/t (configurável).</li>
+            <li><strong>Consumo por operação</strong>: base de 100 FE, multiplicado pelo nível e velocidade.</li>
+            <li><strong>Combustível sólido</strong>: aceita itens que queimam (ex.: carvão) no slot de combustível.
+              O multiplicador de combustível padrão é <strong>x5</strong>.</li>
+            <li>Também pode receber energia por cabos através das faces de automação.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Slots da mineradora</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Slots</th>
+                <th>Função</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>0–8 (9)</td>
+                <td>Saída de minérios</td>
+              </tr>
+              <tr>
+                <td>9–12 (4)</td>
+                <td>Slots de upgrade</td>
+              </tr>
+              <tr>
+                <td>13</td>
+                <td>Componente (define o nível)</td>
+              </tr>
+              <tr>
+                <td>14</td>
+                <td>Encantamento/Fortuna (ferramenta ou livro)</td>
+              </tr>
+              <tr>
+                <td>15</td>
+                <td>Ferramenta de linkagem</td>
+              </tr>
+              <tr>
+                <td>16</td>
+                <td>Combustível</td>
+              </tr>
+              <tr>
+                <td>17</td>
+                <td>Estrutura (blocos de estrutura)</td>
+              </tr>
+              <tr>
+                <td>18</td>
+                <td>Receita / filtro de minério</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Fortuna, upgrades e automação</h3>
+          <ul>
+            <li><strong>Fortuna</strong>: a mineradora usa a picareta ou o livro no slot de encantamento; o nível
+              máximo padrão de Fortuna é <strong>9</strong> (configurável de 1 a 9).</li>
+            <li><strong>Upgrades</strong>: velocidade, força, muffler (silenciador) e pusher (empurrar itens), nos
+              slots 9–12.</li>
+            <li><strong>Automação por faces</strong>: entradas (upgrades, componente e itens de serviço) por qualquer
+              lado; saída de itens apenas por baixo e pelas laterais, nunca por cima.</li>
+            <li><strong>Núcleo de Dados</strong>: registra minérios para a mineração automática, principalmente na
+              mineradora compacta.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Blocos: renderizados a partir de MINER_DATA.sections -->
+      <section id="blocos"></section>
+
+      <!-- Itens: renderizados a partir de MINER_DATA.sections -->
+      <section id="itens"></section>
+
+      <!-- Máquinas -->
+      <section id="maquinas">
+        <div class="section-title">
+          <i class="fas fa-industry"></i> MÁQUINAS
+        </div>
+
+        <div id="machine-list"></div>
+      </section>
+
+      <!-- Comandos -->
+      <section id="comandos">
+        <div class="section-title">
+          <i class="fas fa-terminal"></i> COMANDOS
+        </div>
+        <div class="wiki-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Comando</th>
+                <th>Descrição</th>
+              </tr>
+            </thead>
+            <tbody id="command-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Config: renderizado a partir de MINER_DATA.config / configCode -->
+      <section id="config" data-config-source="MINER_DATA"></section>
+
+      <!-- Datapack: guia opcional renderizado a partir de MINER_DATA.datapack -->
+      <section id="datapack" data-datapack-source="MINER_DATA"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="miner-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="miner-render.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="struct-models.js"></script>
+  <script src="nbt-parser.js"></script>
+  <script src="struct-viewer.js"></script>
+  <script src="../global/carousel.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/config-render.js"></script>
+  <script src="../global/datapack-render.js"></script>
+  <script src="../global/accordion.js"></script>
+</body>
+
+</html>

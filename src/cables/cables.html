@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinity Nexus Cables — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="CABLES_DATA" class="mod-cables">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#mecanicas">
+            <i class="fas fa-gears"></i>
+            <span>Mecânicas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#blocos">
+            <i class="fas fa-cube"></i>
+            <span>Blocos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#itens">
+            <i class="fas fa-gem"></i>
+            <span>Itens</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#config">
+            <i class="fas fa-gear"></i>
+            <span>Config</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Tecnologia</span>
+          <h2 class="mod-title">CABLES</h2>
+          <p>28 cabos configuráveis para mover itens, fluidos, energia, redstone, gases e entidades. Cada face da rede
+            tem modo, filtros, limites e distribuição independentes — e ainda dá para esconder tudo com fachadas.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/cables/logo.png" alt="Infinity Nexus Cables">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+
+        <div class="card-grid">
+          <article class="wiki-card">
+            <h3>28 cabos, 7 tipos</h3>
+            <p>O mod adiciona <strong>sete tipos de cabo</strong> — Item, Fluid, Energy, Redstone, Gas, Entity e
+              Universal — em <strong>quatro tiers</strong>, totalizando 28 cabos. Cada tipo tem cor própria e o tier
+              melhora intervalo, quantidade por operação e alcance da rede.</p>
+            <p>O <strong>Cabo Universal</strong> combina item, fluido, energia, redstone, gás e entidade em um único
+              bloco, com configuração separada por canal.</p>
+          </article>
+
+          <article class="wiki-card">
+            <h3>Configuração por face</h3>
+            <p>Cada uma das seis faces pode estar em <strong>INSERT</strong>, <strong>EXTRACT</strong> ou
+              <strong>DISABLED</strong>. A face INSERT recebe recursos da rede; a EXTRACT puxa do bloco conectado; e
+              DISABLED ignora a face sem remover a conexão física.
+            </p>
+            <p>Na mesma tela você ajusta filtro, quantidade máxima, Keep here/dest, lista de slots, sinal de redstone e
+              a distribuição entre os destinos.</p>
+          </article>
+
+          <article class="wiki-card">
+            <h3>Integrações opcionais</h3>
+            <ul>
+              <li><strong>Mekanism</strong>: necessário apenas para o cabo de gás. Sem ele, os cabos de gás ficam
+                inertes e ocultos.</li>
+              <li><strong>Jade</strong>: mostra tier, face e configuração dos canais no tooltip.</li>
+              <li><strong>Caldeirões</strong>: fluidos com balde entram e saem pelo cabo de fluidos.</li>
+              <li><strong>Colmeias</strong>: o cabo de itens extrai 1 favo por nível de mel.</li>
+            </ul>
+          </article>
+
+          <article class="wiki-card">
+            <h3>Feito para desempenho</h3>
+            <p>Conexões event-driven, snapshots de rede por extrator, <em>smart sleep</em> em faces ociosas e
+              transferências em lote transacional. O painel de <strong>Métricas (K)</strong> mostra operações, volume,
+              sucesso, latência e distribuição por hops.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Mecânicas -->
+      <section id="mecanicas">
+        <div class="section-title">
+          <i class="fas fa-gears"></i> MECÂNICAS
+        </div>
+
+        <div class="wiki-card">
+          <h3>Valores padrão por tier</h3>
+          <p>Os valores abaixo são os padrões de fábrica. Todos podem ser alterados em
+            <code>config/infinity_nexus_cables-common.toml</code>. O Cabo Universal usa a linha do canal
+            correspondente.
+          </p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tipo</th>
+                  <th>Ticks (T1–T4)</th>
+                  <th>Quantidade por operação (T1–T4)</th>
+                  <th>Hops (T1–T4)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Item</td>
+                  <td>20 / 15 / 10 / 5</td>
+                  <td>8 / 16 / 32 / 64 itens</td>
+                  <td>64 / 64 / 64 / 64</td>
+                </tr>
+                <tr>
+                  <td>Fluido</td>
+                  <td>20 / 15 / 10 / 5</td>
+                  <td>1.000 / 2.000 / 4.000 / 8.000 mB</td>
+                  <td>64 / 64 / 64 / 64</td>
+                </tr>
+                <tr>
+                  <td>Energia</td>
+                  <td>20 / 15 / 10 / 5</td>
+                  <td>1.000 / 4.000 / 16.000 / 64.000 FE</td>
+                  <td>64 / 64 / 64 / 64</td>
+                </tr>
+                <tr>
+                  <td>Redstone</td>
+                  <td>20 / 15 / 10 / 5</td>
+                  <td>— (sinal de 0–15)</td>
+                  <td>64 / 64 / 64 / 64</td>
+                </tr>
+                <tr>
+                  <td>Gás</td>
+                  <td>20 / 15 / 10 / 5</td>
+                  <td>1.000 / 2.000 / 4.000 / 8.000 mB</td>
+                  <td>64 / 64 / 64 / 64</td>
+                </tr>
+                <tr>
+                  <td>Entidade</td>
+                  <td>20 / 15 / 10 / 5</td>
+                  <td>1 / 2 / 4 / 8 entidades</td>
+                  <td>64 / 64 / 64 / 64</td>
+                </tr>
+                <tr>
+                  <td>Universal</td>
+                  <td>Por canal</td>
+                  <td>Por canal</td>
+                  <td>64 por canal</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Configuração por face</h3>
+          <p>Clique com o botão direito em um cabo (sem wrench) para abrir a configuração da face apontada. O botão de
+            borda no topo alterna entre as faces conectadas; o botão de informação abre o painel de Hops.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Controle</th>
+                  <th>Valores</th>
+                  <th>Função</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Mode</td>
+                  <td><code>INSERT</code> / <code>EXTRACT</code> / <code>DISABLED</code></td>
+                  <td>Define se a face recebe, puxa ou ignora o canal.</td>
+                </tr>
+                <tr>
+                  <td>Distribution</td>
+                  <td><code>NEAREST</code> / <code>RANDOM</code> / <code>ROUND_ROBIN</code></td>
+                  <td>Como escolher entre os destinos disponíveis na rede.</td>
+                </tr>
+                <tr>
+                  <td>Signal</td>
+                  <td><code>IGNORED</code> / <code>HIGH</code> / <code>LOW</code></td>
+                  <td>Condição de redstone para a face operar.</td>
+                </tr>
+                <tr>
+                  <td>Amount / Max</td>
+                  <td>Número inteiro</td>
+                  <td>Limite por operação naquela face (0 = usa o limite da rede).</td>
+                </tr>
+                <tr>
+                  <td>Keep here / Keep dest</td>
+                  <td>Número inteiro</td>
+                  <td>Mantém uma quantidade na origem ou no destino.</td>
+                </tr>
+                <tr>
+                  <td>Slots</td>
+                  <td>Lista 1-based separada por vírgula</td>
+                  <td>Restringe extração/inserção a slots específicos (item e fluido).</td>
+                </tr>
+                <tr>
+                  <td>Hops</td>
+                  <td>Painel informativo</td>
+                  <td>Lista os destinos INSERT da face EXTRACT com ícone, posição e distância.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Filtros</h3>
+          <p>Cada canal aceita filtro por entrada específica ou tag, com opção de inverter o resultado. O filtro é
+            aplicado tanto na extração quanto na inserção.</p>
+          <ul>
+            <li><strong>Item</strong>: item ou tag, <code>NBT match</code> e <code>ignore durability</code>.</li>
+            <li><strong>Fluido</strong>: fluido ou tag.</li>
+            <li><strong>Gás</strong>: chemical ou tag de chemical (Mekanism).</li>
+            <li><strong>Entidade</strong>: ID ou tag, grupo <code>All/Passive/Hostile</code> e idade
+              <code>All/Baby/Adult</code>.
+            </li>
+            <li><strong>Energia e Redstone</strong>: sem filtro de recurso; usam limite e sinal.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Redstone</h3>
+          <p>O cabo de redstone transporta o sinal pela rede sem fios. Cada face EXTRACT filtra a entrada pelo
+            comparador antes de entrar na rede; cada face INSERT aplica o mesmo filtro na saída e depois a
+            transformação.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Comparador</th>
+                  <th>Transformação</th>
+                  <th>Efeito</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>DIRECT</code>, <code>=</code>, <code>!=</code>, <code>&gt;</code>, <code>&gt;=</code>,
+                    <code>&lt;</code>, <code>&lt;=</code>
+                  </td>
+                  <td><code>DIRECT</code></td>
+                  <td>Compara o sinal com o valor configurado e repassa o resultado.</td>
+                </tr>
+                <tr>
+                  <td>Qualquer</td>
+                  <td><code>NEGATE</code></td>
+                  <td>Inverte o resultado (NOT lógico).</td>
+                </tr>
+                <tr>
+                  <td>Qualquer</td>
+                  <td><code>PULSE</code></td>
+                  <td>Emite o valor filtrado por exatamente 1 tick a cada mudança positiva.</td>
+                </tr>
+                <tr>
+                  <td>Qualquer</td>
+                  <td><code>FLIP</code></td>
+                  <td>Alterna 0/15 a cada borda do sinal.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Cabo de Entidade</h3>
+          <ol>
+            <li>Posicione o cabo e aponte a face desejada para o ar.</li>
+            <li>Use <strong>shift + click</strong> com a Chave de Cabos nessa face para criar o endpoint.</li>
+            <li>Configure uma face como <code>EXTRACT</code> e outra como <code>INSERT</code>.</li>
+            <li>Ajuste categorias, filtros, Keep here/dest e distribuição na página Entity da GUI.</li>
+          </ol>
+          <p>Extract e insert precisam estar na mesma rede. O bloco de destino precisa continuar sendo ar. Entidades
+            copiáveis são recriadas com UUID novo; players e entidades não copiáveis usam teleporte. Espectadores,
+            jogadores dormindo, passageiros, entidades com passageiros e entidades não classificadas (barcos,
+            minecarts etc.) são ignorados.</p>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Tier</th>
+                  <th>Largura máx.</th>
+                  <th>Altura máx.</th>
+                  <th>Entidades por operação</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>T1</td>
+                  <td>1.0</td>
+                  <td>1.0</td>
+                  <td>1</td>
+                </tr>
+                <tr>
+                  <td>T2</td>
+                  <td>1.5</td>
+                  <td>2.0</td>
+                  <td>2</td>
+                </tr>
+                <tr>
+                  <td>T3</td>
+                  <td>2.5</td>
+                  <td>3.0</td>
+                  <td>4</td>
+                </tr>
+                <tr>
+                  <td>T4</td>
+                  <td>4.0</td>
+                  <td>4.0</td>
+                  <td>8</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Fachadas</h3>
+          <ul>
+            <li>Craft uma <strong>fachada vazia</strong> (4 iron nuggets + 1 glass → 4).</li>
+            <li>Clique com o botão direito em um bloco comum para <strong>copiar a aparência</strong>.</li>
+            <li>Clique em um cabo para <strong>aplicar nas 6 faces</strong>. Fachadas são all-or-none.</li>
+            <li>Clique em um cabo já coberto para <strong>clonar</strong> a fachada para o item.</li>
+            <li>Remova com <strong>wrench + shift + attack</strong>; o cabo dropa no máximo uma fachada.</li>
+          </ul>
+          <p>Fachadas são 100% visuais: não têm tick, colisão, luz, slot ou inventário. Uma fachada inteira usa a
+            hitbox e a colisão do bloco copiado; fachadas parciais usam bloco cheio. O toggle
+            <code>features.coversEnabled</code> desativa cópia/aplicação sem quebrar fachadas existentes.
+          </p>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Métricas (tecla K)</h3>
+          <p>Abra o painel com <strong>K</strong> para ver operações, volume movido, taxa de sucesso, latência média e a
+            distribuição por hops em quatro faixas: <code>1–8</code>, <code>9–32</code>, <code>33–64</code> e
+            <code>65+</code>.
+          </p>
+          <ul>
+            <li>Filtre por canal (Item, Fluid, Energy, Gas, Entity) e por modo (Operações, Volume, Latência).</li>
+            <li>O painel <strong>Mais lentos (10 min)</strong> lista as 80 faces de cabo com maior latência;
+              administradores podem clicar para se teleportar até o cabo.</li>
+            <li>Os dados são salvos por mundo em <code>SavedData</code> e atualizados automaticamente a cada 5 s.</li>
+            <li>Reset exige permissão de gamemaster; teleporte exige administrador.</li>
+          </ul>
+          <p><strong>Tentativas</strong> contam chamadas cronometradas que não movem nada; <strong>operações</strong>
+            contam apenas transferências bem-sucedidas.</p>
+        </div>
+      </section>
+
+      <!-- Blocos (renderizado a partir de CABLES_DATA) -->
+      <section id="blocos"></section>
+
+      <!-- Itens (renderizado a partir de CABLES_DATA) -->
+      <section id="itens"></section>
+
+      <!-- Config: renderizado a partir de CABLES_DATA.config / configCode -->
+      <section id="config" data-config-source="CABLES_DATA"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="cables-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="cables-render.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/config-render.js"></script>
+  <script src="../global/accordion.js"></script>
+</body>
+
+</html>

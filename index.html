@@ -1,0 +1,297 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="src/assets/icon.png">
+  <link rel="apple-touch-icon" href="src/assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="src/global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- CABEÇALHO -->
+  <header class="site-header">
+    <div class="logo-area">
+      <img class="logo-icon" src="src/assets/icon.png" alt="Infinity Nexus Mods">
+      <div>
+        <div class="site-title">INFINITY NEXUS MODS</div>
+        <div class="site-subtitle">Minecraft 1.18.2 - 26.3</div>
+      </div>
+    </div>
+
+    <button class="theme-toggle" type="button" data-theme-toggle>
+      <i class="fas fa-moon"></i>
+      <span>Escuro</span>
+    </button>
+  </header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - CATEGORIAS (TIPOS DE MODS) -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li>
+          <details class="category-item">
+            <summary class="category-summary">
+              <i class="fas fa-microchip"></i>
+              <span>Tecnologia</span>
+              <span class="category-badge">3</span>
+              <i class="fas fa-chevron-down category-arrow"></i>
+            </summary>
+            <ul class="mod-list">
+              <li>
+                <a href="src/cables/cables.html">
+                  <i class="fas fa-ethernet"></i>
+                  <span>Cables</span>
+                </a>
+              </li>
+              <li>
+                <a href="src/stevecarts/stevecarts.html">
+                  <i class="fas fa-train"></i>
+                  <span>Steve's Carts</span>
+                </a>
+              </li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="category-item">
+            <summary class="category-summary">
+              <i class="fas fa-gem"></i>
+              <span>Recursos</span>
+              <span class="category-badge">3</span>
+              <i class="fas fa-chevron-down category-arrow"></i>
+            </summary>
+            <ul class="mod-list">
+              <li>
+                <a href="src/miner/miner.html">
+                  <i class="fas fa-cube"></i>
+                  <span>Miner</span>
+                </a>
+              </li>
+              <li>
+                <a href="src/miningdimension/miningdimension.html">
+                  <i class="fas fa-mountain"></i>
+                  <span>Mining Dimension</span>
+                </a>
+              </li>
+              <li>
+                <a href="src/greenhouse/greenhouse.html">
+                  <i class="fas fa-seedling"></i>
+                  <span>Greenhouse</span>
+                </a>
+              </li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="category-item">
+            <summary class="category-summary">
+              <i class="fas fa-toolbox"></i>
+              <span>Utilidades</span>
+              <span class="category-badge">1</span>
+              <i class="fas fa-chevron-down category-arrow"></i>
+            </summary>
+            <ul class="mod-list">
+              <li>
+                <a href="src/core/core.html">
+                  <i class="fas fa-layer-group"></i>
+                  <span>Core</span>
+                </a>
+              </li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="category-item">
+            <summary class="category-summary">
+              <i class="fas fa-dungeon"></i>
+              <span>Aventura</span>
+              <span class="category-badge">1</span>
+              <i class="fas fa-chevron-down category-arrow"></i>
+            </summary>
+            <ul class="mod-list">
+              <li>
+                <a href="src/ruin/ruin.html">
+                  <i class="fas fa-dungeon"></i>
+                  <span>Ruin</span>
+                </a>
+              </li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="category-item">
+            <summary class="category-summary">
+              <i class="fas fa-dragon"></i>
+              <span>Criaturas</span>
+              <span class="category-badge">0</span>
+              <i class="fas fa-chevron-down category-arrow"></i>
+            </summary>
+            <ul class="mod-list">
+              <li class="empty-mod">Nenhum mod ainda</li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="category-item">
+            <summary class="category-summary">
+              <i class="fas fa-boxes-stacked"></i>
+              <span>Armazenamento</span>
+              <span class="category-badge">1</span>
+              <i class="fas fa-chevron-down category-arrow"></i>
+            </summary>
+            <ul class="mod-list">
+              <li>
+                <a href="src/piledingots/piledingots.html">
+                  <i class="fas fa-cubes"></i>
+                  <span>Piled Ingots</span>
+                </a>
+              </li>
+            </ul>
+          </details>
+        </li>
+        <li>
+          <details class="category-item">
+            <summary class="category-summary">
+              <i class="fas fa-gauge-high"></i>
+              <span>Otimização</span>
+              <span class="category-badge">0</span>
+              <i class="fas fa-chevron-down category-arrow"></i>
+            </summary>
+            <ul class="mod-list">
+              <li class="empty-mod">Nenhum mod ainda</li>
+            </ul>
+          </details>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner de boas vindas -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <h2>BEM-VINDO À WIKI DE MODS DO INFINITY NEXUS</h2>
+          <p>Aqui você vai encontrar todos os mods que usamos no servidor Infinity Nexus, organizados por tipo. Navegue
+            por categorias, e ferramentas de auxilio para addons e datapacks</p>
+        </div>
+        <div class="welcome-icon">📘</div>
+      </div>
+
+      <!-- Seção de categorias em destaque / cards -->
+      <section>
+        <div class="section-title">
+          <i class="fas fa-star"></i> DESTAQUES
+        </div>
+        <div class="card-grid">
+          <article class="wiki-card">
+            <span class="card-category-tag">Tecnologia</span>
+            <h3>Infinity Nexus Cables</h3>
+            <p>28 cabos configuráveis para itens, fluidos, energia, redstone, gases e entidades, com quatro tiers,
+              filtros por face, fachadas e painel de métricas.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-ethernet"></i> NeoForge</span>
+              <a class="card-btn" href="src/cables/cables.html">LER MAIS</a>
+            </div>
+          </article>
+          <article class="wiki-card">
+            <span class="card-category-tag">Recursos</span>
+            <h3>Miner</h3>
+            <p>Infinity Nexus Miner — mineradora automática multibloco, com estruturas por nível e minerador
+              compacto de fim de jogo.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-gamepad"></i> NeoForge</span>
+              <a class="card-btn" href="src/miner/miner.html">LER MAIS</a>
+            </div>
+          </article>
+          <article class="wiki-card">
+            <span class="card-category-tag">Recursos</span>
+            <h3>Mining Dimension</h3>
+            <p>Dimensão plana em camadas com minérios vanilla e de mais de 20 mods, acesso por portal ou comando e
+              retorno ao ponto exato de saída.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-mountain"></i> NeoForge</span>
+              <a class="card-btn" href="src/miningdimension/miningdimension.html">LER MAIS</a>
+            </div>
+          </article>
+          <article class="wiki-card">
+            <span class="card-category-tag">Recursos</span>
+            <h3>Greenhouse</h3>
+            <p>Infinity Nexus Greenhouse — colheita automática em uma sala fechada, com tiers por componente, upgrades
+              de plantio, irrigação, fertilização e coleta.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-seedling"></i> NeoForge</span>
+              <a class="card-btn" href="src/greenhouse/greenhouse.html">LER MAIS</a>
+            </div>
+          </article>
+          <article class="wiki-card">
+            <span class="card-category-tag">Tecnologia</span>
+            <h3>Steve's Carts</h3>
+            <p>Steve's Carts ReTracked — carrinhos modulares com carcaças, motores, ferramentas, armazenamento,
+              addons e automação de carga e fluidos.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-train"></i> NeoForge</span>
+              <a class="card-btn" href="src/stevecarts/stevecarts.html">LER MAIS</a>
+            </div>
+          </article>
+          <article class="wiki-card">
+            <span class="card-category-tag">Biblioteca</span>
+            <h3>Core</h3>
+            <p>Infinity Nexus Core — biblioteca compartilhada com componentes, upgrades, Linking Tool, data
+              components, tags e APIs para máquinas, inventário, energia, fluidos e GUI.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-layer-group"></i> NeoForge</span>
+              <a class="card-btn" href="src/core/core.html">LER MAIS</a>
+            </div>
+          </article>
+          <article class="wiki-card">
+            <span class="card-category-tag">Aventura</span>
+            <h3>Ruin</h3>
+            <p>Infinity Nexus Ruin — ruína procedural sala a sala, com portas por tier, arqueologia, habilidades e
+              golem de cobre companheiro.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-dungeon"></i> NeoForge</span>
+              <a class="card-btn" href="src/ruin/ruin.html">LER MAIS</a>
+            </div>
+          </article>
+          <article class="wiki-card">
+            <span class="card-category-tag">Armazenamento</span>
+            <h3>Piled Ingots</h3>
+            <p>Pilhas de lingotes no estilo TFC que guardam até 64 lingotes, com coloração automática por metal e
+              suporte opcional a JEI e Jade.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-cubes"></i> NeoForge</span>
+              <a class="card-btn" href="src/piledingots/piledingots.html">LER MAIS</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer class="site-footer">
+    <p><span>Infinity Nexus Mods</span> — Base para organização de mods • Feito com ❤️ para a comunidade</p>
+    <p style="font-size: 0.75rem; margin-top: 5px; color: #666;">'-' '-' '-'</p>
+  </footer>
+
+  <!-- Modelos custom compartilhados (global: window.STRUCT_MODELS) -->
+  <script src="src/miner/struct-models.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="stylesheet" href="../../style.css" />
+</head>
+<body>
+  <pre id="out"></pre>
+  <script>
+    (function () {
+      var out = [];
+      for (var i = 0; i < document.styleSheets.length; i++) {
+        var rules = document.styleSheets[i].cssRules || [];
+        for (var j = 0; j < rules.length; j++) {
+          var r = rules[j];
+          if (r.selectorText && /\.entry:hover/.test(r.selectorText)) {
+            out.push(r.cssText);
+          }
+        }
+      }
+      document.getElementById('out').textContent = out.join('\n');
+    })();
+  </script>
+</body>
+</html>

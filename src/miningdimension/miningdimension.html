@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mining Dimension — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="MININGDIMENSION_DATA" class="mod-miningdimension">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#como-entrar">
+            <i class="fas fa-door-open"></i>
+            <span>Como entrar</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#dimensao">
+            <i class="fas fa-mountain"></i>
+            <span>A dimensão</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#mods">
+            <i class="fas fa-gem"></i>
+            <span>Mods suportados</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#comandos">
+            <i class="fas fa-terminal"></i>
+            <span>Comandos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#compatibilidade">
+            <i class="fas fa-plug"></i>
+            <span>Compatibilidade</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#config">
+            <i class="fas fa-sliders"></i>
+            <span>Config</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#datapack">
+            <i class="fas fa-file-code"></i>
+            <span>Datapack</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Recursos</span>
+          <h2 class="mod-title">MINING DIMENSION</h2>
+          <p>Uma dimensão de mineração plana e em camadas, recheada de minérios vanilla e de dezenas de mods. Entre
+            pelo portal de mossy cobblestone ou pelo comando e volte exatamente para onde estava.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/miningdimension/logo.png" alt="Infinity Mining Dimension">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Infinity Mining Dimension</h3>
+          <p>O <strong>Infinity Mining Dimension</strong> adiciona uma dimensão feita para minerar: um mundo plano com
+            camadas de <strong>end stone</strong>, <strong>netherrack</strong>, <strong>deepslate</strong> e
+            <strong>stone</strong>, cada uma povoada com os minérios certos.
+          </p>
+          <p>A geração de minérios é <strong>100% via datapack</strong>. Cada mod só injeta seus minérios se estiver
+            instalado, então o pack não quebra nem gera minérios de mods ausentes. Estão mapeados minérios de mais de
+            20 mods, além de todos os minérios vanilla.</p>
+          <p>Você pode entrar de dois jeitos: montando um <strong>portal de mossy cobblestone</strong> e acendendo com
+            isqueiro, ou usando o comando <code>/mine</code>. Na volta, o mod lembra a posição exata de onde você saiu
+            no Overworld.</p>
+          <p>É um mod leve, sem blocos ou itens novos, feito para rodar no servidor com geração de mundo por datapack.
+          </p>
+        </div>
+      </section>
+
+      <!-- Galeria de imagens do mod -->
+      <div class="carousel" data-carousel-source="MININGDIMENSION_DATA" data-carousel-label="Galeria de imagens do mod"></div>
+
+      <!-- Como entrar -->
+      <section id="como-entrar">
+        <div class="section-title">
+          <i class="fas fa-door-open"></i> COMO ENTRAR
+        </div>
+
+        <div class="wiki-card">
+          <h3>Portal de Mossy Cobblestone</h3>
+          <p>Monte uma moldura de <strong>mossy cobblestone</strong> de 4 blocos de largura por 5 de altura, com um
+            vão de <strong>2x3</strong> no centro — igual a um portal do Nether, mas de pedra musgosa. Acenda clicando
+            na moldura com <strong>isqueiro (flint and steel)</strong>.</p>
+          <pre class="recipe-line" style="line-height:1.5;">M M M M
+M     M
+M     M
+M     M
+M M M M</pre>
+          <p><strong>M</strong> = Mossy Cobblestone · o interior (vão) fica vazio. O portal acende com uma explosão de
+            partículas e preenche o vão com uma <strong>luz invisível</strong> (nível 10) para iluminar a passagem.</p>
+          <ul>
+            <li>Funciona tanto no <strong>Overworld</strong> quanto <strong>dentro da própria dimensão</strong>.</li>
+            <li>Depois de aceso, basta <strong>entrar no vão</strong> para viajar. Há um cooldown de 3 segundos entre
+              viagens.</li>
+            <li>A moldura precisa estar completa: se você quebrar um bloco, o portal apaga e a luz é removida.</li>
+            <li>O portal é salvo no mundo e persiste após reiniciar o servidor ou recarregar os chunks.</li>
+            <li>É <strong>100% server-side</strong>: usa apenas blocos vanilla, sem entidade ou bloco novo.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Voltar para casa</h3>
+          <p>Ao entrar na dimensão, o mod salva a sua posição no Overworld em
+            <code>config/InfinityNexus/InfinityMiningDimension/Locations/&lt;jogador&gt;.json</code>. Ao voltar, você é
+            teleportado para esse ponto — não para o spawn.
+          </p>
+          <ul>
+            <li>Se o arquivo de posição não existir, você volta para o <strong>spawn do mundo</strong>.</li>
+            <li>Se a posição salva estiver dentro de um portal, o mod empurra você para um ponto seguro ao lado dele
+              (correção da versão 5.0.1).</li>
+            <li>O arquivo é criado automaticamente na primeira viagem e atualizado a cada entrada.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- A dimensão -->
+      <section id="dimensao">
+        <div class="section-title">
+          <i class="fas fa-mountain"></i> A DIMENSÃO
+        </div>
+
+        <div class="wiki-card">
+          <h3>Camadas do mundo</h3>
+          <p>O mundo é gerado no modo <strong>flat</strong>, em camadas fixas. A superfície fica no <strong>Y
+              74</strong>
+            e o ponto de chegada padrão é o <strong>Y 75</strong>.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Camada</th>
+                <th>Bloco</th>
+                <th>Y</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Base</td>
+                <td>Bedrock</td>
+                <td>-64</td>
+              </tr>
+              <tr>
+                <td>1</td>
+                <td>End Stone</td>
+                <td>-63 a -32</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Netherrack</td>
+                <td>-31 a 0</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Deepslate</td>
+                <td>1 a 32</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Stone</td>
+                <td>33 a 64</td>
+              </tr>
+              <tr>
+                <td>Superfície</td>
+                <td>Gravel, Sand, Red Sand e Grass</td>
+                <td>65 a 74</td>
+              </tr>
+            </tbody>
+          </table>
+          <p style="margin-top:0.8rem;">Os minérios são remapeados para essas faixas: minérios de End na camada de end
+            stone, minérios do Nether na netherrack, e os minérios de pedra nas camadas de deepslate e stone.</p>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Características</h3>
+          <ul>
+            <li><strong>Altura do mundo</strong>: -64 até 256 (altura lógica 256).</li>
+            <li><strong>Sempre meio-dia</strong>: o tempo é fixo em 6000 ticks, com luz ambiente 15.</li>
+            <li><strong>Sem monstros</strong>: só animais passivos (vaca, ovelha, galinha e porco) aparecem.</li>
+            <li><strong>Cavernas e desfiladeiros</strong>: carvers de cave, canyon, cave extra e nether cave.</li>
+            <li><strong>Superfície viva</strong>: árvores, flores, bambu, cactos, melões e abóboras.</li>
+            <li><strong>Sem cama ou âncora de respawn</strong>; sem raids e sem luta contra o dragão.</li>
+            <li><strong>Escala de coordenadas 8</strong>, como no Nether.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Mods suportados: renderizado a partir de MININGDIMENSION_DATA.sections -->
+      <section id="mods"></section>
+
+      <!-- Comandos -->
+      <section id="comandos">
+        <div class="section-title">
+          <i class="fas fa-terminal"></i> COMANDOS
+        </div>
+        <div class="wiki-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Comando</th>
+                <th>Descrição</th>
+              </tr>
+            </thead>
+            <tbody id="command-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Compatibilidade -->
+      <section id="compatibilidade">
+        <div class="section-title">
+          <i class="fas fa-plug"></i> COMPATIBILIDADE
+        </div>
+
+        <div class="wiki-card">
+          <h3>Versões e dependências</h3>
+          <ul>
+            <li><strong>Minecraft 26.1.2</strong> + <strong>NeoForge 26.1.2.120</strong> ou mais novo (Java 21).</li>
+            <li>Também publicado para <strong>1.21.1</strong>, <strong>1.20.1</strong> e <strong>1.18.2</strong>.</li>
+            <li>Não exige nenhum outro mod. Os minérios de outros mods só aparecem se eles estiverem instalados.</li>
+            <li><strong>Não é compatível com Terrablender.</strong></li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Servidor e cliente</h3>
+          <p>O mod não adiciona blocos, itens ou entidades novas: é geração de mundo por datapack mais lógica de
+            servidor. Por isso pode ser instalado apenas no servidor — o cliente não precisa baixar nada para jogar.</p>
+        </div>
+      </section>
+
+      <!-- Config: renderizado a partir de MININGDIMENSION_DATA.config / configCode -->
+      <section id="config" data-config-source="MININGDIMENSION_DATA"></section>
+
+      <!-- Datapack: guia opcional renderizado a partir de MININGDIMENSION_DATA.datapack -->
+      <section id="datapack" data-datapack-source="MININGDIMENSION_DATA"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="miningdimension-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="miningdimension-render.js"></script>
+  <script src="../global/carousel.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/config-render.js"></script>
+  <script src="../global/datapack-render.js"></script>
+  <script src="../global/accordion.js"></script>
+</body>
+
+</html>

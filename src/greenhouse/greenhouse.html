@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Greenhouse — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="GREENHOUSE_DATA" class="mod-greenhouse">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#mecanicas">
+            <i class="fas fa-gears"></i>
+            <span>Mecânicas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#blocos">
+            <i class="fas fa-cube"></i>
+            <span>Blocos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#itens">
+            <i class="fas fa-gem"></i>
+            <span>Itens</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#receitas">
+            <i class="fas fa-seedling"></i>
+            <span>Receitas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#maquinas">
+            <i class="fas fa-industry"></i>
+            <span>Máquinas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#comandos">
+            <i class="fas fa-terminal"></i>
+            <span>Comandos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#config">
+            <i class="fas fa-sliders"></i>
+            <span>Config</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#datapack">
+            <i class="fas fa-file-code"></i>
+            <span>Datapack</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Recursos</span>
+          <h2 class="mod-title">GREENHOUSE</h2>
+          <p>Infinity Nexus Greenhouse — colheita automática dentro de uma sala fechada. Monte a estufa, instale um
+            componente e mantenha luz, água e um aldeão agricultor para produzir plantações sem parar.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/greenhouse/logo.png" alt="Greenhouse">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Infinity Nexus Greenhouse</h3>
+          <p>O <strong>Greenhouse</strong> é a estufa automática do Infinity Nexus. Ela ocupa uma
+            <strong>sala fechada</strong> e colhe as plantações que estiverem dentro dela, convertendo cada colheita
+            pelas <strong>receitas de estufa</strong> do mod e dos mods compatíveis.</p>
+          <p>Para funcionar, a máquina precisa de um <strong>componente</strong> (que define o tier e a área máxima),
+            <strong>energia</strong> ou combustível, <strong>luz de bloco</strong>, pelo menos uma plantação e um
+            <strong>aldeão agricultor</strong> dentro da área. A vedação também é obrigatória: o mod calcula o interior
+            a partir do bloco da estufa.</p>
+          <p>O mod inclui <strong>223 receitas</strong> prontas — de trigo e bambu a recursos de Mystical Agriculture,
+            Allthemodium, Forbidden Arcanus, Hexerei, Malum, Occultism, Silent Gear e Immersive Engineering.</p>
+        </div>
+      </section>
+
+      <!-- Galeria de imagens do mod -->
+      <div class="carousel" data-carousel-source="GREENHOUSE_DATA" data-carousel-label="Galeria de imagens do mod"></div>
+
+      <!-- Mecânicas -->
+      <section id="mecanicas">
+        <div class="section-title">
+          <i class="fas fa-gears"></i> MECÂNICAS
+        </div>
+
+        <div class="wiki-card">
+          <h3>Como montar a estufa</h3>
+          <p>A estufa precisa fazer parte da <strong>vedação</strong> da sala. O cálculo começa no bloco da máquina e
+            se espalha pelos blocos internos conectados: ar, plantações, água, cactos, cana, vinhas, melancia, abóbora,
+            colmeias e blocos da lista <code>list_of_solid_allow_blocks</code>. O chão pode ser farmland, terra, grama,
+            areia das almas ou blocos equivalentes.</p>
+          <p>O interior pode ter qualquer formato, desde que o número de blocos não passe do limite do tier. O mod
+            limita a busca a um raio de <strong>35 blocos</strong> ao redor da máquina.</p>
+
+          <div class="subheading">Requisitos para funcionar</div>
+          <ul>
+            <li><strong>Redstone desligado</strong> — um sinal ativo pausa a máquina.</li>
+            <li><strong>Componente</strong> no slot 13 — define o tier e a área máxima.</li>
+            <li><strong>Energia</strong> no buffer (150.000 FE) ou combustível sólido no slot 16.</li>
+            <li><strong>Pelo menos 1 plantação</strong> dentro da área.</li>
+            <li><strong>Área interna</strong> menor ou igual ao limite do tier.</li>
+            <li><strong>Luz de bloco ≥ 4</strong> no bloco da estufa.</li>
+            <li><strong>1 aldeão agricultor</strong> dentro da área.</li>
+            <li><strong>Link</strong> opcional pela ferramenta de linkagem.</li>
+          </ul>
+
+          <div class="subheading">Área interna por tier</div>
+          <table>
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Componente</th>
+                <th>Área máxima</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Redstone</td>
+                <td>50 blocos</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Básico</td>
+                <td>100 blocos</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Reforçado</td>
+                <td>200 blocos</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Lógico</td>
+                <td>300 blocos</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Avançado</td>
+                <td>400 blocos</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>Refinado</td>
+                <td>600 blocos</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>Integral</td>
+                <td>800 blocos</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>Ancestral</td>
+                <td>1000 blocos</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>Infinity</td>
+                <td>1200 blocos</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Ciclo de operação</h3>
+          <ol>
+            <li>Verifica redstone, componente, energia e slot de saída livre.</li>
+            <li>Calcula a área interna e localiza as plantações. Sem plantação, a máquina para.</li>
+            <li>Prepara o chão: com uma enxada no slot 14, converte terra e grama em farmland; com o upgrade de
+              irrigação e água no tanque, hidrata os farmlands.</li>
+            <li>Confere a luz de bloco (mínimo 4) e a presença do aldeão agricultor.</li>
+            <li>Avança o progresso (60 ticks base, reduzido pelo upgrade de velocidade até o mínimo configurado).</li>
+            <li>Colhe a plantação madura que combine com a receita (bloco + propriedades) e extrai os drops, consumindo
+              energia.</li>
+            <li>Com os upgrades: aplica bone meal, planta sementes e coleta itens caídos.</li>
+            <li>Envia os resultados para os 9 slots de saída; depois usa o link ou o pusher. Se as saídas estiverem
+              cheias, o dono é avisado.</li>
+          </ol>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Upgrades</h3>
+          <p>Os upgrades ocupam os <strong>slots 9–12</strong> (até 4). Escolha a combinação conforme a automação
+            desejada.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Upgrade</th>
+                <th>Efeito</th>
+                <th>Origem</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Velocidade</td>
+                <td>Reduz o tempo por operação (respeita o mínimo de ticks).</td>
+                <td>Core</td>
+              </tr>
+              <tr>
+                <td>Força</td>
+                <td>Aumenta a força da máquina; na estufa, +10 FE no custo por upgrade.</td>
+                <td>Core</td>
+              </tr>
+              <tr>
+                <td>Muffler</td>
+                <td>Silencia os sons da estufa.</td>
+                <td>Core</td>
+              </tr>
+              <tr>
+                <td>Pusher</td>
+                <td>Ejeta itens para o inventário acima ou para a direção configurada.</td>
+                <td>Core</td>
+              </tr>
+              <tr>
+                <td>Fertilizante</td>
+                <td>Aplica bone meal nas plantações (usa o slot 17).</td>
+                <td>Mod</td>
+              </tr>
+              <tr>
+                <td>Irrigação</td>
+                <td>Hidrata os farmlands consumindo água do tanque.</td>
+                <td>Mod</td>
+              </tr>
+              <tr>
+                <td>Plantio</td>
+                <td>Planta sementes do slot 18.</td>
+                <td>Mod</td>
+              </tr>
+              <tr>
+                <td>Coletor</td>
+                <td>Recolhe itens caídos dentro da área.</td>
+                <td>Mod</td>
+              </tr>
+              <tr>
+                <td>Saída Secundária</td>
+                <td>+25% de chance nos drops secundários por upgrade (até +100%).</td>
+                <td>Mod</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Slots da estufa</h3>
+          <table>
+            <thead>
+              <tr>
+                <th>Slots</th>
+                <th>Função</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>0–8 (9)</td>
+                <td>Saída de itens</td>
+              </tr>
+              <tr>
+                <td>9–12 (4)</td>
+                <td>Upgrades</td>
+              </tr>
+              <tr>
+                <td>13</td>
+                <td>Componente (define o tier)</td>
+              </tr>
+              <tr>
+                <td>14</td>
+                <td>Enxada (prepara farmland)</td>
+              </tr>
+              <tr>
+                <td>15</td>
+                <td>Ferramenta de linkagem</td>
+              </tr>
+              <tr>
+                <td>16</td>
+                <td>Combustível sólido</td>
+              </tr>
+              <tr>
+                <td>17</td>
+                <td>Bone meal (fertilizante)</td>
+              </tr>
+              <tr>
+                <td>18</td>
+                <td>Sementes / plantações para plantar</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Energia, fluido e combustível</h3>
+          <ul>
+            <li><strong>Capacidade de energia</strong>: 150.000 FE (configurável).</li>
+            <li><strong>Transferência</strong>: 100.000 FE/t (configurável).</li>
+            <li><strong>Consumo por operação</strong>: base de 100 FE, escalado pelo tier, velocidade e força.</li>
+            <li><strong>Combustível sólido</strong>: aceita itens que queimam no slot 16; o multiplicador padrão é
+              <strong>x5</strong>.</li>
+            <li><strong>Tanque de fluidos</strong>: 10.000 mB, usado pelo upgrade de irrigação. Entrada apenas por
+              automação.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Link, automação e aviso ao dono</h3>
+          <ul>
+            <li><strong>Link</strong>: a ferramenta de linkagem no slot 15 conecta a estufa a inventários para enviar
+              as saídas automaticamente.</li>
+            <li><strong>Pusher</strong>: ejeta itens para o inventário acima ou para a direção configurada no upgrade.
+            </li>
+            <li><strong>Automação por faces</strong>: insere apenas nos slots de serviço (9–18) e extrai apenas das
+              saídas (0–8). Energia e fluido são somente entrada.</li>
+            <li><strong>Aviso ao dono</strong>: quando os 9 slots de saída estão cheios, o dono recebe uma mensagem com
+              botão <strong>[TP]</strong>. O aviso tem intervalo de 1200 ticks (cerca de 60 segundos).</li>
+            <li><strong>Componente</strong>: pode perder durabilidade ou ser consumido a cada operação, conforme
+              <code>greenhouse_cost_component_durability</code>.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Blocos: renderizados a partir de GREENHOUSE_DATA.sections -->
+      <section id="blocos"></section>
+
+      <!-- Itens: renderizados a partir de GREENHOUSE_DATA.sections -->
+      <section id="itens"></section>
+
+      <!-- Receitas -->
+      <section id="receitas">
+        <div class="section-title">
+          <i class="fas fa-seedling"></i> RECEITAS
+        </div>
+
+        <div class="wiki-card">
+          <h3>Receitas de estufa</h3>
+          <p>A estufa não planta nem colhe tudo automaticamente: cada plantação precisa de uma
+            <strong>receita de estufa</strong> que combine com o bloco e as propriedades exigidas. O mod já inclui
+            <strong>223 receitas</strong>.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Origem</th>
+                <th>Receitas</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Minecraft (vanilla)</td>
+                <td>66</td>
+              </tr>
+              <tr>
+                <td>Mystical Agriculture (ingots, gems, mobs e misc)</td>
+                <td>136</td>
+              </tr>
+              <tr>
+                <td>Hexerei</td>
+                <td>5</td>
+              </tr>
+              <tr>
+                <td>Forbidden Arcanus</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td>Allthemodium</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Malum</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Silent Gear</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>Occultism</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <td>Immersive Engineering</td>
+                <td>1</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>O campo <code>ingredient</code> define o <strong>tier mínimo do componente</strong>: 217 receitas exigem
+            qualquer componente (<code>up_1</code>) e 6 exigem nível 2 ou maior (<code>up_2</code>). Para adicionar ou
+            editar receitas, veja a aba <a href="#datapack">Datapack</a>.</p>
+        </div>
+      </section>
+
+      <!-- Máquinas -->
+      <section id="maquinas">
+        <div class="section-title">
+          <i class="fas fa-industry"></i> MÁQUINAS
+        </div>
+
+        <div id="machine-list"></div>
+      </section>
+
+      <!-- Comandos -->
+      <section id="comandos">
+        <div class="section-title">
+          <i class="fas fa-terminal"></i> COMANDOS
+        </div>
+        <div class="wiki-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Comando</th>
+                <th>Descrição</th>
+              </tr>
+            </thead>
+            <tbody id="command-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Config: renderizado a partir de GREENHOUSE_DATA.config / configCode -->
+      <section id="config" data-config-source="GREENHOUSE_DATA"></section>
+
+      <!-- Datapack: guia opcional renderizado a partir de GREENHOUSE_DATA.datapack -->
+      <section id="datapack" data-datapack-source="GREENHOUSE_DATA"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="greenhouse-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="greenhouse-render.js"></script>
+  <script src="../global/carousel.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/config-render.js"></script>
+  <script src="../global/datapack-render.js"></script>
+  <script src="../global/accordion.js"></script>
+</body>
+
+</html>

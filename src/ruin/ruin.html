@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinity Nexus Ruin — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="RUIN_DATA">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#lore">
+            <i class="fas fa-book"></i>
+            <span>Lore</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#mecanicas">
+            <i class="fas fa-gears"></i>
+            <span>Mecânicas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#salas">
+            <i class="fas fa-table-cells-large"></i>
+            <span>Templates de Sala</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#blocos">
+            <i class="fas fa-cube"></i>
+            <span>Blocos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#itens">
+            <i class="fas fa-gem"></i>
+            <span>Itens</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#maquinas">
+            <i class="fas fa-microchip"></i>
+            <span>Sistemas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#comandos">
+            <i class="fas fa-terminal"></i>
+            <span>Comandos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#config">
+            <i class="fas fa-sliders"></i>
+            <span>Config</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Aventura</span>
+          <h2 class="mod-title">RUIN</h2>
+          <p>Explore a ruína procedural escondida sob o mundo. Abra portas com chaves por tier, escove areia e
+            cascalho suspeitos, colete tesouros arqueológicos, evolua suas habilidades e desperte um golem de cobre
+            companheiro.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/ruin/logo.png" alt="Infinity Nexus Ruin">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Infinity Nexus Ruin</h3>
+          <p>O <strong>Infinity Nexus Ruin</strong> adiciona uma <strong>dimensão de ruína procedural</strong> gerada
+            sala por sala a partir de templates. O progresso é <strong>compartilhado por mundo</strong>: todos os
+            jogadores exploram a mesma ruína, que cresce conforme as portas são abertas.</p>
+          <p>Cada sala é preenchida com areia e cascalho — parte deles <strong>suspeita</strong> — e cercada por
+            portas de contenção. Derrote os mobs da sala (se houver) e use uma <strong>Chave da Ruína</strong> no
+            ejetor para abrir a passagem e seguir para o próximo cômodo. O tier da chave influencia a sala sorteada, a
+            moeda e o loot vanilla, além da chance de ganhar pontos de habilidade.</p>
+          <p>O mod também adiciona <strong>escavação arqueológica</strong>, <strong>cinco trilhas de
+              habilidade</strong>, <strong>comerciantes</strong> na sala inicial, um <strong>golem de cobre
+              companheiro</strong> e integração opcional com <strong>JEI</strong> e <strong>Jade</strong>.</p>
+          <p>O mod é <strong>100% server-side</strong>: apenas o servidor precisa do jar. Jogadores sem o mod
+            conseguem entrar e jogar normalmente.</p>
+        </div>
+      </section>
+
+      <!-- Galeria de imagens do mod -->
+      <div class="carousel" data-carousel-source="RUIN_DATA" data-carousel-label="Galeria de imagens do mod"></div>
+
+      <!-- Lore -->
+      <section id="lore" data-lore-source="RUIN_DATA"></section>
+
+      <!-- Templates de sala (.nbt) -->
+      <section id="salas">
+        <div class="section-title">
+          <i class="fas fa-table-cells-large"></i> TEMPLATES DE SALA
+        </div>
+
+        <div class="wiki-card">
+          <h3>Templates de sala</h3>
+          <p>Todas as salas usam templates <code>.nbt</code> e são escolhidas por peso dentro do pool exato do tier
+            da chave. O peso é o mesmo em todos os tiers em que a sala aparece. O espaço livre ao lado da porta também
+            limita quais salas podem ser sorteadas.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Sala</th>
+                <th>Peso</th>
+                <th>Portas</th>
+                <th>Tier mín.</th>
+                <th>Observação</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sala inicial</td>
+                <td>0</td>
+                <td>4</td>
+                <td>1 (única)</td>
+                <td>Colocada uma vez; contém portal, comerciantes, mesa de habilidades e ranking.</td>
+              </tr>
+              <tr>
+                <td>Corredor reto</td>
+                <td>10</td>
+                <td>2</td>
+                <td>1</td>
+                <td>Passagem simples.</td>
+              </tr>
+              <tr>
+                <td>Corredor em L</td>
+                <td>10</td>
+                <td>2</td>
+                <td>1</td>
+                <td>Curva fechada.</td>
+              </tr>
+              <tr>
+                <td>Corredor em T</td>
+                <td>10</td>
+                <td>3</td>
+                <td>1</td>
+                <td>Três saídas.</td>
+              </tr>
+              <tr>
+                <td>Corredor em X</td>
+                <td>10</td>
+                <td>4</td>
+                <td>1</td>
+                <td>Cruzamento com quatro saídas.</td>
+              </tr>
+              <tr>
+                <td>Corredor longo (3x)</td>
+                <td>10</td>
+                <td>2</td>
+                <td>1</td>
+                <td>Trecho alongado de 12×9×44 (<code>corredor_x3_0</code>), com portas nas pontas.</td>
+              </tr>
+              <tr>
+                <td>Corredor vertical</td>
+                <td>7</td>
+                <td>2</td>
+                <td>1</td>
+                <td>Conecta andares diferentes.</td>
+              </tr>
+              <tr>
+                <td>Aquário</td>
+                <td>5</td>
+                <td>2</td>
+                <td>1</td>
+                <td>Sala temática com água.</td>
+              </tr>
+              <tr>
+                <td>Laboratório</td>
+                <td>4</td>
+                <td>3</td>
+                <td>1</td>
+                <td>Sala de pesquisa dos golens.</td>
+              </tr>
+              <tr>
+                <td>Sala comum 1</td>
+                <td>3</td>
+                <td>4</td>
+                <td>1</td>
+                <td>Cômodo amplo <code>sala_1</code>.</td>
+              </tr>
+              <tr>
+                <td>Sala comum 2</td>
+                <td>2</td>
+                <td>4</td>
+                <td>1</td>
+                <td>Cômodo amplo alternativo <code>sala_0</code>.</td>
+              </tr>
+              <tr>
+                <td>Mina com carrinho</td>
+                <td>2</td>
+                <td>1</td>
+                <td>1</td>
+                <td>Trilhos e carrinho.</td>
+              </tr>
+              <tr>
+                <td>Área de mineração</td>
+                <td>1</td>
+                <td>7</td>
+                <td>1</td>
+                <td>Grande área de escavação com várias saídas.</td>
+              </tr>
+              <tr>
+                <td>Parkour</td>
+                <td>1</td>
+                <td>2</td>
+                <td>1</td>
+                <td>Desafio de plataforma.</td>
+              </tr>
+              <tr>
+                <td>Geodo</td>
+                <td>1</td>
+                <td>8</td>
+                <td>6</td>
+                <td>Sala de ametista de 48×18×48 (<code>geode_0</code>); entra no tier 6.</td>
+              </tr>
+              <tr>
+                <td>Estação de trem</td>
+                <td>1</td>
+                <td>3</td>
+                <td>8</td>
+                <td>Sala grande de 51×27×51 com trilhos (<code>train_station</code>); entra no tier 8.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="group-desc"><strong>Nota:</strong> o pool é exato por tier. Geodo e Estação de trem só aparecem
+            nos tiers 6 e 8, respectivamente; a sala inicial é colocada uma única vez.</p>
+        </div>
+      </section>
+
+      <!-- Mecânicas -->
+      <section id="mecanicas">
+        <div class="section-title">
+          <i class="fas fa-gears"></i> MECÂNICAS
+        </div>
+
+        <div class="wiki-card">
+          <h3>Como entrar e sair</h3>
+          <ol>
+            <li>Coloque um <strong>composter</strong> e cubra com um <strong>carpete</strong>. Esse é o marcador de
+              portal padrão.</li>
+            <li>Fique em cima do marcador por <strong>5 segundos</strong> para entrar na ruína.</li>
+            <li>Para sair, use o portal da sala inicial. O servidor devolve você ao ponto onde entrou no Overworld
+              (ou ao spawn, se não houver registro).</li>
+          </ol>
+          <p>Não há bloco de portal customizado: a dimensão é detectada pelo servidor. Um cooldown por jogador evita
+            teleportes em loop.</p>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Salas e portas</h3>
+          <ul>
+            <li>Cada porta é um vão com <strong>barreiras</strong> e um <strong>ejetor (dispenser)</strong>, com uma
+              <strong>lodestone</strong> atrás como âncora.
+            </li>
+            <li>Clique com o botão direito no ejetor usando uma <strong>Chave da Ruína</strong>. A chave é consumida
+              (exceto no modo criativo) e a sala vizinha é sorteada e encaixada <strong>porta com porta</strong>.</li>
+            <li>O tier da chave (1 a 10) define o tier da sala sorteada, a paleta de blocos e a moeda arqueológica. Não
+              é preciso ter uma chave de tier igual ou maior: qualquer chave válida abre a porta.</li>
+            <li>Com mobs vivos na sala, a porta não abre até que todos sejam derrotados.</li>
+            <li>Se não houver espaço para a sala, o ejetor é selado com <strong>bedrock</strong>.</li>
+            <li>Salas só são geradas quando uma porta é aberta. O progresso é salvo no mundo.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Escavação e arqueologia</h3>
+          <ul>
+            <li>Dentro da ruína, quebre <strong>areia</strong> e <strong>cascalho</strong> com a <strong>mão
+                vazia</strong>. Há <strong>5%</strong> de chance de dropar uma Moeda da Ruína.</li>
+            <li>Blocos <strong>suspeitos</strong> não podem ser quebrados: use um <strong>pincel</strong> para
+              escavar. Ao gerar a sala, cerca de <strong>25%</strong> dos blocos de areia/cascalho viram suspeitos.</li>
+            <li>O bloco suspeito faz um único sorteio entre a Moeda da Ruína do tier e as seis tabelas vanilla de
+              arqueologia (config <code>vanillaSuspiciousLoot</code>, ligada por padrão). A moeda tem peso 6 a 8 contra
+              peso 1 de cada tabela vanilla, então deixa de ser garantida; desligada, ela é garantida.</li>
+            <li>As tabelas de tier e o loot vanilla podem ser alterados por packs e datapacks.</li>
+            <li>Com a config desligada, a escovação entrega somente a moeda do tier. O tier também define a melhoria do
+              Perito.</li>
+            <li>O comando <code>/ruin loots</code> e o JEI permitem visualizar as tabelas por tier.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Habilidades e pontos</h3>
+          <p>Os pontos de habilidade são ganhos ao abrir portas (chance de <strong>5%</strong> no tier 1 até
+            <strong>50%</strong> no tier 10) e podem ser comprados com moedas. Clique com o botão direito no
+            <strong>lectern</strong> da sala inicial para abrir a GUI.
+          </p>
+          <table>
+            <thead>
+              <tr>
+                <th>Habilidade</th>
+                <th>Nível máx. (padrão)</th>
+                <th>Efeito</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Escavador</td>
+                <td>5</td>
+                <td>Ao quebrar areia/cascalho, chance de quebrar blocos extras na mesma sala (+10% e +1 bloco por
+                  nível).</td>
+              </tr>
+              <tr>
+                <td>Arqueólogo</td>
+                <td>5</td>
+                <td>Ao terminar de escovar, chance de escovar blocos suspeitos extras na mesma sala (+10% e +1 por
+                  nível).</td>
+              </tr>
+              <tr>
+                <td>Moedas</td>
+                <td>5</td>
+                <td>Chance de duplicar o drop de moedas encontrado em blocos suspeitos (+10% por nível, máx. 50%).</td>
+              </tr>
+              <tr>
+                <td>Combate</td>
+                <td>5</td>
+                <td>Ao matar mobs, chance de dropar uma chave um tier abaixo do tier da sala (0,05% a 3%).</td>
+              </tr>
+              <tr>
+                <td>Perito</td>
+                <td>5</td>
+                <td>Sobe ao escovar blocos suspeitos. Chance de aumentar o tier da moeda (x2, máx. 50%).</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>O custo para subir para o nível <strong>N</strong> é <strong>N x 5 pontos</strong>. Dá para diminuir o
+            nível e devolver os pontos na GUI. É possível ativar o nível automático na config.</p>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Proteção da ruína</h3>
+          <p>Dentro da dimensão, o servidor bloqueia quebra de blocos não permitidos, colocação de blocos, interação
+            com blocos fora das exceções, explosões, fluidos e spawn de mobs natural. No modo criativo, a proteção é
+            ignorada. As ações permitidas são:</p>
+          <ul>
+            <li>Escavar blocos suspeitos com pincel.</li>
+            <li>Quebrar areia/cascalho com a mão vazia.</li>
+            <li>Interagir com o ejetor usando uma chave.</li>
+            <li>Interagir com os blocos e contêineres liberados na config (baús, barril, mesa de trabalho, lectern,
+              etc.).</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Companheiro: Golem de Cobre</h3>
+          <ul>
+            <li>Encontre uma <strong>estátua de golem de cobre</strong> nas salas (fora da sala inicial) e use
+              um <strong>fragmento de ametista</strong> para reviver. Só é possível ter um golem por jogador.</li>
+            <li>O golem segue o dono, coleta itens próximos e entrega no pé do jogador.</li>
+            <li>Bateria inicial de <strong>6000 ticks (300s)</strong>, máximo de <strong>24000 ticks (1200s)</strong>.
+              Recarregue com ametista (+6000 ticks). Sem bateria, ele oxida e congela.</li>
+            <li>Sobe de nível ao entregar itens e ao ouvir memórias. Cada nível aumenta velocidade, raio de coleta e
+              slots de carga; a cada 10 níveis ganha mais um slot/raio.</li>
+            <li>Use o <strong>botão de recall</strong> (alavanca perto de um bloco de ametista) para chamar o golem.
+              Cada recall consome um uso comprado do Comerciante de Pincéis.</li>
+            <li>O golem não atravessa dimensões e é salvo ao sair da ruína.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Mobs das salas</h3>
+          <p>Os mobs nascem em spawners marcados dentro dos templates. Cada tier tem vida, dano e armadura base,
+            pools próprios de prefixos e sufixos, e uma lista de mobs. Na coluna de mobs, o número entre parênteses é
+            a vida; dano e armadura só aparecem quando diferem da base do tier (formato
+            <code>vida; dano/armadura</code>).
+            A lista abaixo é o padrão do mod; packs e datapacks podem modificar ou substituir esses mobs.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Tier</th>
+                <th>Base (Vida / Dano / Armadura)</th>
+                <th>Mobs</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>20 / 3 / 0</td>
+                <td>Zumbi (24), Esqueleto (22), Aranha (25), Traça (26), Slime (23)</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>28 / 5 / 4</td>
+                <td>Casca (31), Aranha da Caverna (30), Afogado (33), Pantanoso (30), Aldeão Zumbi (35)</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>40 / 8 / 8</td>
+                <td>Esqueleto Wither (36; 8/6), Piglin Bruto (50; 9/8), Blaze (24; 6/4), Devastador (80; 12/10),
+                  Hoglin (20)</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>55 / 11 / 11</td>
+                <td>Creeper (40), Endermite (60; 12/10), Saqueador (40), Vindicador (40), Cubo de Magma (40)</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>75 / 15 / 15</td>
+                <td>Bruxa (70), Guardião (70), Errante (60), Brisa (90), Vex (40)</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>100 / 20 / 20</td>
+                <td>Invocador (850; 16/14), Guardião Ancião (1600; 24/24), Ghast (90), Abelha (90), Zoglin (90)</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>130 / 25 / 26</td>
+                <td>Espectro (100), Piglin (100), Ilusionista (1500; 28/24), Endermite (100), Esqueleto Wither
+                  (1100; 22/20)</td>
+              </tr>
+              <tr>
+                <td>8</td>
+                <td>170 / 32 / 33</td>
+                <td>Devastador (2600; 40/40), Invocador (2300; 38/34), Guardião Ancião (3000; 42/42), Piglin Bruto
+                  (2400; 40/38), Endermite (1900; 34/30)</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>220 / 40 / 40</td>
+                <td>Devastador (3400; 50/50), Guardião Ancião (4000; 50/48), Invocador (3200; 50/44), Piglin Bruto
+                  (3300; 52/46), Ghast (3000; 46/40), Creeper (2800; 44/44)</td>
+              </tr>
+              <tr>
+                <td>10</td>
+                <td>290 / 50 / 48</td>
+                <td>Defensor (8000; 70/60), Devastador (4500; 60/56), Guardião Ancião (5200; 60/55), Invocador
+                  (4200; 58/50), Piglin Bruto (4400; 62/52)</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Os nomes são montados com <code>%prefix% %name% %suffix%</code> usando os pools de prefixos e sufixos do
+            tier (ex.: <em>Antigo Zumbi da Ruína</em>).</p>
+          <p class="group-desc"><strong>Limites:</strong> em jogo, a vida é limitada a 1024, a armadura a 30 e o dano a
+            2048. A quantidade de mobs por sala também é limitada por <code>mobMaxPerRoom</code> (16 por padrão).</p>
+        </div>
+      </section>
+
+      <!-- Blocos: renderizados a partir de RUIN_DATA.sections -->
+      <section id="blocos"></section>
+
+      <!-- Itens: renderizados a partir de RUIN_DATA.sections -->
+      <section id="itens"></section>
+
+      <!-- Sistemas -->
+      <section id="maquinas">
+        <div class="section-title">
+          <i class="fas fa-microchip"></i> SISTEMAS
+        </div>
+
+        <div id="machine-list"></div>
+
+        <template id="machine-portal-body">
+          <div class="machine-body">
+            <p>O portal liga o Overworld à dimensão da ruína. Não existe bloco de portal registrado: o servidor
+              detecta o jogador sobre o marcador e teleporta.</p>
+
+            <h4 class="machine-subtitle">Como montar</h4>
+            <ol>
+              <li>Coloque um <strong>composter</strong> no chão.</li>
+              <li>Cubra com um <strong>carpete</strong>.</li>
+              <li>Fique em cima por <strong>5 segundos</strong>.</li>
+            </ol>
+            <p>Na primeira entrada, a sala inicial é gerada na origem da dimensão. O retorno usa a última posição de
+              entrada no Overworld.</p>
+          </div>
+        </template>
+
+        <template id="machine-door-body">
+          <div class="machine-body">
+            <p>A porta é formada por barreiras, um ejetor e uma lodestone de âncora. A abertura gera a próxima sala e
+              remove os blocos num raio de 4 (9x9x9).</p>
+
+            <h4 class="machine-subtitle">Abrindo uma porta</h4>
+            <ol>
+              <li>Derrote todos os mobs da sala atual (se houver).</li>
+              <li>Segure uma <strong>Chave da Ruína</strong> válida.</li>
+              <li>Clique com o botão direito no ejetor.</li>
+              <li>A chave é consumida, a sala é sorteada e encaixada, e a passagem é aberta.</li>
+            </ol>
+
+            <h4 class="machine-subtitle">Preço das chaves</h4>
+            <table>
+              <thead>
+                <tr>
+                  <th>Tier da chave</th>
+                  <th>Preço (moedas)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1</td>
+                  <td>5</td>
+                </tr>
+                <tr>
+                  <td>2</td>
+                  <td>10</td>
+                </tr>
+                <tr>
+                  <td>3</td>
+                  <td>15</td>
+                </tr>
+                <tr>
+                  <td>4</td>
+                  <td>20</td>
+                </tr>
+                <tr>
+                  <td>5</td>
+                  <td>25</td>
+                </tr>
+                <tr>
+                  <td>6</td>
+                  <td>30</td>
+                </tr>
+                <tr>
+                  <td>7</td>
+                  <td>35</td>
+                </tr>
+                <tr>
+                  <td>8</td>
+                  <td>40</td>
+                </tr>
+                <tr>
+                  <td>9</td>
+                  <td>45</td>
+                </tr>
+                <tr>
+                  <td>10</td>
+                  <td>50</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>O preço é <strong>tier x keyPrice</strong> (padrão 5). As chaves são vendidas pelo Comerciante da
+              Ruína, na sala inicial.</p>
+          </div>
+        </template>
+
+        <template id="machine-golem-body">
+          <div class="machine-body">
+            <p>O golem de cobre é um companheiro pessoal que coleta itens e ajuda a explorar. Ele é invulnerável,
+              persistente e não atravessa dimensões.</p>
+
+            <figure class="machine-figure">
+              <img src="../assets/ruin/entities/golem_oxi.png" alt="Golem de cobre oxidado com a bateria esgotada">
+              <figcaption>Quando a bateria acaba, o golem oxida e congela.</figcaption>
+            </figure>
+
+            <h4 class="machine-subtitle">Como reviver</h4>
+            <ol>
+              <li>Encontre uma estátua de golem de cobre nas salas (qualquer estágio de oxidação).</li>
+              <li>Use um <strong>fragmento de ametista</strong> na estátua.</li>
+              <li>O golem desperta e passa a seguir você.</li>
+            </ol>
+
+            <h4 class="machine-subtitle">Valores padrão</h4>
+            <table>
+              <thead>
+                <tr>
+                  <th>Atributo</th>
+                  <th>Valor</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Bateria inicial / máxima</td>
+                  <td>6000 / 24000 ticks (300s / 1200s)</td>
+                </tr>
+                <tr>
+                  <td>Carga por ametista</td>
+                  <td>+6000 ticks (300s)</td>
+                </tr>
+                <tr>
+                  <td>Nível máximo</td>
+                  <td>100</td>
+                </tr>
+                <tr>
+                  <td>XP para o próximo nível</td>
+                  <td>100 + (nível - 1) x 50</td>
+                </tr>
+                <tr>
+                  <td>Raio de coleta</td>
+                  <td>8 (+1 a cada 10 níveis, máx. 16)</td>
+                </tr>
+                <tr>
+                  <td>Slots de carga</td>
+                  <td>1 (+1 a cada 10 níveis, máx. 10)</td>
+                </tr>
+                <tr>
+                  <td>Distância de entrega</td>
+                  <td>3 blocos</td>
+                </tr>
+                <tr>
+                  <td>Preço do recall</td>
+                  <td>20 moedas por uso</td>
+                </tr>
+              </tbody>
+            </table>
+            <p>Clique com o botão direito no golem com ametista na mão para recarregar; sem ametista, o clique mostra o
+              status (nível, bateria e carga).</p>
+          </div>
+        </template>
+
+        <template id="machine-skill-body">
+          <div class="machine-body">
+            <p>A mesa de habilidades é um <strong>lectern</strong> na sala inicial. Cada habilidade ocupa uma coluna
+              de lãs: branca mostra os detalhes, verde sobe de nível e laranja abaixa e devolve os pontos.</p>
+
+            <h4 class="machine-subtitle">Pontos e custos</h4>
+            <ul>
+              <li><strong>Pontos por porta</strong>: 1 ponto quando a rolagem de chance acerta (5% a 50% conforme
+                o tier da chave).</li>
+              <li><strong>Custo de nível</strong>: nível N custa N x 5 pontos.</li>
+              <li><strong>Pacotes de pontos</strong>: 1 por 5, 5 por 20 e 10 por 35 moedas (padrão).</li>
+              <li><strong>Nível automático</strong>: desativado por padrão; quando ativado, os pontos são gastos
+                automaticamente em todas as habilidades habilitadas.</li>
+            </ul>
+
+            <h4 class="machine-subtitle">Perito</h4>
+            <p>O Perito não é comprado: ele sobe ao escovar blocos suspeitos (20 escovações por nível, por padrão). O
+              ranking com os melhores exploradores aparece num painel na sala inicial, ancorado no bloco de ametista.
+            </p>
+          </div>
+        </template>
+      </section>
+
+      <!-- Comandos -->
+      <section id="comandos">
+        <div class="section-title">
+          <i class="fas fa-terminal"></i> COMANDOS
+        </div>
+        <div class="wiki-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Comando</th>
+                <th>Descrição</th>
+              </tr>
+            </thead>
+            <tbody id="command-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Config: renderizado a partir de RUIN_DATA.config / configCode -->
+      <section id="config" data-config-source="RUIN_DATA"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="ruin-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="ruin-render.js"></script>
+  <script src="../global/carousel.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/config-render.js"></script>
+  <script src="../global/lore-render.js"></script>
+  <script src="../global/accordion.js"></script>
+</body>
+
+</html>

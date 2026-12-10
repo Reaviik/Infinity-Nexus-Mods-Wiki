@@ -1,5 +1,7 @@
 <h1 style="font-family:monospace;font-size:22px;color:#f7c948;background-color:#2d3d22;border:4px solid #6b8c4a;text-align:center;line-height:1.5;padding-left:12px;">INFINITY NEXUS MINER</h1>
 
+<p style="text-align:center;margin:12px 0 0;"><a href="https://infinitywiki.netlify.app/" target="_blank" style="display:block;font-family:monospace;font-size:14px;font-weight:700;color:#f7c948;background-color:#2d3d22;border:4px solid #6b8c4a;border-radius:4px;text-decoration:none;padding:12px 16px;line-height:1.6;">&#128214; INFINITY NEXUS WIKI<br><span style="color:#d9cba8;font-size:11px;font-weight:400;">Guides, recipes, commands and config</span></a></p>
+
 <p style="text-align:center;color:#d9cba8;font-size:14px;">Automatic multi-block mining with infinite resource generation through recipes.</p>
 
 <div style="border:3px solid #8b6b4b;background-color:#111;">

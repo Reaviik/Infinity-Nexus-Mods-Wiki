@@ -352,6 +352,25 @@
     return recipe ? JSON.stringify(recipe, null, 2) : '';
   }
 
+  function buildMachineFigure(print) {
+    var figure = make('figure', 'machine-figure');
+    if (print.gui) figure.classList.add('is-gui');
+
+    var img = make('img');
+    img.src = print.src;
+    img.alt = print.alt || '';
+    img.loading = 'lazy';
+    figure.appendChild(img);
+
+    if (print.caption) {
+      var caption = make('figcaption');
+      appendInline(caption, print.caption);
+      figure.appendChild(caption);
+    }
+
+    return figure;
+  }
+
   function buildMachineBody(machine) {
     var body = make('div', 'machine-body');
 
@@ -412,6 +431,10 @@
       }
     });
 
+    (machine.prints || []).forEach(function (print) {
+      body.appendChild(buildMachineFigure(print));
+    });
+
     if (machine.recipe) {
       var recipe = typeof machine.recipe === 'object' ? machine.recipe : { code: machine.recipe };
       var title = recipe.title || (recipe.file ? 'Recipe (JSON) • ' + recipe.file : 'Recipe (JSON)');
@@ -439,7 +462,7 @@
       var template = document.getElementById(prefix + machine.id + '-body');
       if (template) {
         parts.details.appendChild(template.content.cloneNode(true));
-      } else if (machine.desc || (machine.how && machine.how.length) || machine.recipe) {
+      } else if (machine.desc || (machine.how && machine.how.length) || (machine.prints && machine.prints.length) || machine.recipe) {
         parts.details.appendChild(buildMachineBody(machine));
       }
 
@@ -537,6 +560,8 @@
     renderCommands: renderCommands,
     createMachine: createMachine,
     renderMachineList: renderMachineList,
+    buildMachineBody: buildMachineBody,
+    buildMachineFigure: buildMachineFigure,
     codeBlock: codeBlock,
     countSection: countSection,
     curseBadgeUrl: curseBadgeUrl,

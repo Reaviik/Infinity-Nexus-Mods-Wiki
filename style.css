@@ -1106,14 +1106,18 @@ a.card-btn {
 }
 
 .machine-figure img {
-  width: 112px;
-  height: 112px;
-  object-fit: contain;
-  image-rendering: pixelated;
+  max-width: 100%;
+  max-height: 420px;
+  height: auto;
   background: #f5f0e1;
   border: 1px solid #c0a882;
   border-radius: 6px;
   padding: 0.35rem;
+  box-sizing: border-box;
+}
+
+.machine-figure.is-gui img {
+  image-rendering: pixelated;
 }
 
 .machine-figure figcaption {
@@ -2172,6 +2176,69 @@ body.mod-greenhouse .entry-name {
 body.mod-greenhouse .entry-sub {
   font-size: 0.56rem;
   letter-spacing: 0.6px;
+}
+
+/* Ajustes específicos da wiki do Market */
+body.mod-market img.welcome-icon {
+  width: 110px;
+  height: 110px;
+  image-rendering: pixelated;
+}
+
+body.mod-market .entry-grid {
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+}
+
+body.mod-market .entry {
+  grid-template-rows: 56px auto auto;
+  min-height: 156px;
+}
+
+body.mod-market .entry-name {
+  font-size: 0.74rem;
+}
+
+body.mod-market .entry-sub {
+  font-size: 0.56rem;
+  letter-spacing: 0.6px;
+}
+
+/* Ajustes específicos da wiki do Infinity Nexus */
+body.mod-infinity img.welcome-icon {
+  width: 118px;
+  height: 118px;
+  image-rendering: pixelated;
+}
+
+body.mod-infinity .entry-grid {
+  grid-template-columns: repeat(auto-fill, minmax(124px, 1fr));
+}
+
+body.mod-infinity .entry {
+  grid-template-rows: 52px auto auto;
+  min-height: 150px;
+}
+
+body.mod-infinity .entry-name {
+  font-size: 0.72rem;
+  line-height: 1.25;
+}
+
+body.mod-infinity .entry-sub {
+  font-size: 0.54rem;
+  letter-spacing: 0.5px;
+}
+
+body.mod-infinity .machine-icon .block-render {
+  --block-size: 50px;
+}
+
+body.mod-infinity .machine-icon img {
+  image-rendering: auto;
+}
+
+body.mod-infinity .block-render.is-image .block-image {
+  image-rendering: auto;
 }
 
 .theme-toggle {

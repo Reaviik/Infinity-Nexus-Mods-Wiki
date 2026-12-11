@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Multiblock — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="MULTIBLOCK_DATA">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#recursos">
+            <i class="fas fa-list-check"></i>
+            <span>Recursos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#comecar">
+            <i class="fas fa-rocket"></i>
+            <span>Como começar</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#documentacao">
+            <i class="fas fa-book"></i>
+            <span>Documentação</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Tecnologia</span>
+          <h2 class="mod-title">INFINITY NEXUS MULTIBLOCK</h2>
+          <p>Framework data-driven para criar máquinas multibloco no NeoForge. Estruturas, controllers, inventário,
+            energia, fluidos, GUI e receitas definidos em JSON — sem escrever uma classe Java para cada máquina.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/multiblock/logo.png" alt="Infinity Nexus Multiblock">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Infinity Nexus Multiblock</h3>
+          <p>O <strong>Multiblock</strong> é o framework de multiblocos do Infinity Nexus. Ele permite que
+            <strong>datapacks</strong> definam o formato da estrutura, os slots, as capabilities, a GUI e as receitas
+            de uma máquina — tudo em JSON, sem recompilar o mod.</p>
+          <p>É um mod voltado para <strong>criadores de modpacks e datapacks</strong>: esta build não inclui máquinas
+            prontas. Os blocos controller dinâmicos vêm de JSONs empacotados no próprio jar, e os datapacks carregam
+            ou sobrescrevem definições que podem ser atualizadas com <code>/reload</code>.</p>
+          <p>Inclui ferramentas no jogo como <strong>preview da estrutura</strong>, <strong>montagem automática</strong>
+            a partir do inventário e <strong>exportação do pattern</strong> para JSON, além de integração com
+            <strong>JEI</strong>, <strong>Jade</strong> e um <strong>builder visual</strong> no navegador.</p>
+          <p><strong>Em desenvolvimento:</strong> o projeto está em constante mudança e os addons de recursos
+            (Mekanism, Botania e Thaumaturge) estão em beta. O mod entrega o sistema de multiblocos e exemplos, não
+            uma progressão de máquinas completa.</p>
+        </div>
+      </section>
+
+      <!-- Recursos: renderizado a partir de MULTIBLOCK_DATA.sections -->
+      <section id="recursos"></section>
+
+      <!-- Como começar -->
+      <section id="comecar">
+        <div class="section-title">
+          <i class="fas fa-rocket"></i> COMO COMEÇAR
+        </div>
+        <div class="wiki-card">
+          <h3>Para criadores de datapacks</h3>
+          <ul>
+            <li>Monte a definição no <strong>builder visual</strong> ou escreva o JSON manualmente.</li>
+            <li>Salve em <code>data/&lt;namespace&gt;/multiblock/&lt;path&gt;.json</code>; o <code>id</code> precisa
+              bater com o caminho do arquivo.</li>
+            <li>Coloque as receitas em <code>data/&lt;namespace&gt;/recipe/&lt;arquivo&gt;.json</code>.</li>
+            <li>Entre no mundo e use <code>/reload</code> para carregar as definições.</li>
+            <li>Para criar um bloco controller novo, o JSON precisa estar no namespace do mod — o que exige recompilar
+              e reiniciar.</li>
+          </ul>
+        </div>
+        <div class="wiki-card">
+          <h3>Para jogadores e modpacks</h3>
+          <ul>
+            <li>Instale o mod junto do <strong>Infinity Nexus Core</strong>; ele não adiciona máquinas sozinho.</li>
+            <li>As máquinas aparecem quando um datapack ou outro mod define um controller.</li>
+            <li>Clique em um controller não formado para iniciar a montagem automática, ou agache para colocar os
+              blocos manualmente.</li>
+            <li>Segure um controller na mão para ver a pré-visualização da estrutura.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Documentação -->
+      <section id="documentacao">
+        <div class="section-title">
+          <i class="fas fa-book"></i> DOCUMENTAÇÃO
+        </div>
+        <div class="card-grid">
+          <article class="wiki-card">
+            <span class="card-category-tag">Wiki</span>
+            <h3>Wiki do Desenvolvedor</h3>
+            <p>Guia completo de definições, patterns, matchers, slots, capabilities, GUI, controllers e receitas.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-book-open"></i> Referência</span>
+              <a class="card-btn" href="https://incmm.netlify.app/wiki/" target="_blank" rel="noopener">ABRIR</a>
+            </div>
+          </article>
+          <article class="wiki-card">
+            <span class="card-category-tag">Ferramenta</span>
+            <h3>Builder Visual</h3>
+            <p>Monte o multibloco no navegador com preview 3D e exporte o JSON pronto para o datapack.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-wand-magic-sparkles"></i> Online</span>
+              <a class="card-btn" href="https://incmm.netlify.app/" target="_blank" rel="noopener">ABRIR</a>
+            </div>
+          </article>
+          <article class="wiki-card">
+            <span class="card-category-tag">Addons</span>
+            <h3>Guia de Addons</h3>
+            <p>Como criar addons de recursos e estender as capabilities de energia, fluidos, chemical, mana e
+              essentia.</p>
+            <div class="card-meta">
+              <span><i class="fas fa-puzzle-piece"></i> Extensão</span>
+              <a class="card-btn" href="https://incmm.netlify.app/wiki/addons" target="_blank" rel="noopener">ABRIR</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="multiblock-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="multiblock-render.js"></script>
+  <script src="../global/entry-hover.js"></script>
+</body>
+
+</html>

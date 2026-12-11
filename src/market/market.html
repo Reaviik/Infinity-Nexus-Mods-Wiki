@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Market — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="MARKET_DATA" class="mod-market">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#como-funciona">
+            <i class="fas fa-gears"></i>
+            <span>Como funciona</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#blocos">
+            <i class="fas fa-cubes"></i>
+            <span>Blocos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#itens">
+            <i class="fas fa-gem"></i>
+            <span>Itens</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#maquinas">
+            <i class="fas fa-industry"></i>
+            <span>Máquinas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#comandos">
+            <i class="fas fa-terminal"></i>
+            <span>Comandos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#config">
+            <i class="fas fa-sliders"></i>
+            <span>Config</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Economia</span>
+          <h2 class="mod-title">MARKET</h2>
+          <p>Infinity Nexus Market — sistema completo de economia e comércio. Venda, compre e gerencie itens com
+            máquinas especializadas, tickets programáveis, saldo de moedas e um mercado global compartilhado.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/market/logo.png" alt="Market">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Infinity Nexus Market</h3>
+          <p>O <strong>Market</strong> adiciona um sistema de <strong>economia e comércio</strong> ao jogo. Cada
+            jogador tem um <strong>saldo de moedas</strong>, e três máquinas cuidam das transações: a
+            <strong>Vending Machine</strong> vende, a <strong>Buying Machine</strong> compra automaticamente e a
+            <strong>Market Machine</strong> é o núcleo global onde os itens ficam listados.</p>
+          <p>Os itens são vendidos por <strong>preço por unidade</strong>, com <strong>inflação dinâmica</strong>,
+            <strong>limite de vendas</strong> por jogador, <strong>limpeza automática</strong> de vendas expiradas e uma
+            <strong>loteria semanal</strong> opcional. Tudo é configurável.</p>
+          <p>O banco de dados funciona <strong>sem configuração</strong> com SQLite local, mas servidores de alto volume
+            podem usar <strong>MySQL</strong> dedicado. O mod integra com <strong>JEI</strong> e <strong>Jade</strong> e
+            tem suporte a <strong>inglês e português</strong>.</p>
+        </div>
+      </section>
+
+      <!-- Galeria de imagens do mod -->
+      <div class="carousel" data-carousel-source="MARKET_DATA" data-carousel-label="Galeria de imagens do mod"></div>
+
+      <!-- Como funciona -->
+      <section id="como-funciona">
+        <div class="section-title">
+          <i class="fas fa-gears"></i> COMO FUNCIONA
+        </div>
+
+        <div class="wiki-card">
+          <h3>Fluxo básico</h3>
+          <ol>
+            <li><strong>Coloque as máquinas</strong> na sua base: Vending para vender, Buying para comprar e Market
+              para navegar no mercado.</li>
+            <li><strong>Venda itens</strong> colocando-os na Vending Machine e definindo o preço por unidade.</li>
+            <li><strong>Compre itens</strong> pela Market Machine, filtrando por preço, quantidade e vendedor.</li>
+            <li><strong>Automatize compras</strong> criando um Ticket na Market Machine e usando-o na Buying Machine.</li>
+            <li><strong>Gerencie</strong> suas vendas, saldo e limite de anúncios direto nas interfaces.</li>
+          </ol>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Tickets programáveis</h3>
+          <p>O <strong>Ticket</strong> é um item que guarda os dados de um anúncio: item, quantidade, preço, vendedor e
+            se o vendedor é aleatório ou específico. Na tela do Market, segure um ticket vazio, selecione o item e
+            clique em <strong>"Copy to Ticket"</strong>. Depois, basta colocá-lo na Buying Machine e ativar o modo
+            automático.</p>
+          <p>Segundo o próprio tooltip do mod, também é possível criar um ticket personalizado segurando o item em uma
+            mão e o ticket na outra. Outros recursos aparecem ao clicar com o ticket na mão.</p>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Economia</h3>
+          <ul>
+            <li><strong>Saldo de moedas</strong>: cada jogador tem um saldo, gerenciado por comandos.</li>
+            <li><strong>Preço por unidade</strong>: o valor exibido no mercado é sempre por item.</li>
+            <li><strong>Inflação dinâmica</strong>: o preço base dos itens do servidor se ajusta com o tempo, dentro de
+              limites configuráveis.</li>
+            <li><strong>Limite de vendas</strong>: cada jogador pode ter um número máximo de anúncios ativos.</li>
+            <li><strong>Compra pelo servidor</strong>: se você anunciar abaixo do percentual mínimo do preço do
+              servidor, o servidor compra o item automaticamente.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Itens do servidor</h3>
+          <ol>
+            <li>Entre no <strong>modo criativo</strong>.</li>
+            <li>Coloque uma <strong>Vending Machine</strong>; ela será marcada automaticamente como máquina do
+              servidor.</li>
+            <li>Adicione os itens que deseja vender como itens do servidor.</li>
+            <li>Eles aparecem para todos os jogadores no mercado e <strong>nunca expiram nem esgotam</strong>.</li>
+          </ol>
+          <p>É o jeito ideal de oferecer itens essenciais, materiais raros ou recompensas sempre disponíveis.</p>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Banco de dados</h3>
+          <p>Por padrão o mod usa um arquivo <strong>SQLite</strong> local em
+            <code>config/infinity_nexus_market/market.db</code>. Não precisa configurar nada: ideal para jogar com
+            amigos.</p>
+          <p>Para servidores com muitas máquinas comprando e vendendo sem parar, use <strong>MySQL</strong> dedicado
+            (alto desempenho) mudando <code>storage_type = "mysql"</code> e preenchendo IP, porta, banco, usuário e
+            senha. As tabelas necessárias são criadas automaticamente na primeira inicialização, nos dois modos.</p>
+        </div>
+      </section>
+
+      <!-- Blocos: renderizados a partir de MARKET_DATA.sections -->
+      <section id="blocos"></section>
+
+      <!-- Itens: renderizados a partir de MARKET_DATA.sections -->
+      <section id="itens"></section>
+
+      <!-- Máquinas -->
+      <section id="maquinas">
+        <div class="section-title">
+          <i class="fas fa-industry"></i> MÁQUINAS
+        </div>
+
+        <div id="machine-list"></div>
+      </section>
+
+      <!-- Comandos -->
+      <section id="comandos">
+        <div class="section-title">
+          <i class="fas fa-terminal"></i> COMANDOS
+        </div>
+        <div class="wiki-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Comando</th>
+                <th>Descrição</th>
+              </tr>
+            </thead>
+            <tbody id="command-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Config: renderizado a partir de MARKET_DATA.config / configCode -->
+      <section id="config" data-config-source="MARKET_DATA"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="market-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="market-render.js"></script>
+  <script src="../global/carousel.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/config-render.js"></script>
+</body>
+
+</html>

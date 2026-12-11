@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Companion — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .carousel-slide img {
+      object-fit: contain;
+      image-rendering: pixelated;
+      background: radial-gradient(circle at 50% 40%, #2a2118, #0d0a06 70%);
+      padding: 2rem;
+    }
+  </style>
+</head>
+
+<body data-layout-mod="COMPANION_DATA">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#mecanicas">
+            <i class="fas fa-gears"></i>
+            <span>Mecânicas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#skins">
+            <i class="fas fa-mask"></i>
+            <span>Skins</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#modulos">
+            <i class="fas fa-microchip"></i>
+            <span>Módulos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#comandos">
+            <i class="fas fa-terminal"></i>
+            <span>Comandos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#config">
+            <i class="fas fa-sliders"></i>
+            <span>Config</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Criaturas</span>
+          <h2 class="mod-title">INFINITY NEXUS COMPANION</h2>
+          <p>Um companheiro que acompanha o jogador, evolui de nível e executa tarefas automáticas com módulos:
+            combate, mineração, coleta, cura, alimentação e destaque de minérios.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/companion/logo.png" alt="Infinity Nexus Companion">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Infinity Nexus Companion</h3>
+          <p>O <strong>Companion</strong> adiciona um <strong>pet</strong> que fica ao lado do jogador e evolui
+            ganhando <strong>XP</strong> enquanto trabalha. Ele tem um inventário próprio, slots de módulo, slot de
+            capacete, slot de skin e um slot utilitário para comida.</p>
+          <p>Os módulos ligam funções automáticas: atacar inimigos, escanear ameaças, minerar minérios, sugar itens do
+            chão, curar o dono, alimentá-lo, destacar minérios e enviar itens para um baú.</p>
+          <p>O pet é <strong>invulnerável</strong>, não desaparece por distância e é salvo junto com o mundo. É um mod
+            <strong>independente</strong>, sem dependências obrigatórias.</p>
+        </div>
+      </section>
+
+      <!-- Galeria de imagens do mod -->
+      <div class="carousel" data-carousel-source="COMPANION_DATA" data-carousel-label="Galeria de skins do companheiro"></div>
+
+      <!-- Mecânicas -->
+      <section id="mecanicas">
+        <div class="section-title">
+          <i class="fas fa-gears"></i> MECÂNICAS
+        </div>
+
+        <div class="wiki-card">
+          <h3>Como funciona</h3>
+          <ul>
+            <li>O pet é <strong>atribuído automaticamente</strong> no primeiro login do jogador
+              (<code>autoAssignPetOnFirstLogin</code>) e também pode ser invocado por comando.</li>
+            <li>Ele fica próximo ao dono e segue o jogador, inclusive <strong>entre dimensões</strong>.</li>
+            <li>Pressione <strong>Z</strong> para alternar a posição do pet (categoria <em>Infinity Nexus</em> nas
+              teclas).</li>
+            <li>É <strong>invulnerável</strong> a dano, não desaparece por distância e é salvo com o mundo.</li>
+            <li><strong>Clique direito</strong> no pet para abrir o inventário (somente o dono ou jogadores em
+              criativo).</li>
+            <li>Na interface, use os botões para <strong>trocar</strong> e <strong>consumir</strong> a skin equipada no
+              slot de skin.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Níveis e XP</h3>
+          <p>O pet começa no nível <strong>0</strong> e vai até o nível <strong>10</strong> (configurável). Ele ganha XP
+            ao usar módulos de combate, coleta e teleporte.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Transição</th>
+                <th>XP necessário</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Nível 0 → 1</td>
+                <td>50</td>
+              </tr>
+              <tr>
+                <td>Nível 1 → 2</td>
+                <td>150</td>
+              </tr>
+              <tr>
+                <td>Nível 2 → 3</td>
+                <td>400</td>
+              </tr>
+              <tr>
+                <td>Nível 3 → 4</td>
+                <td>800</td>
+              </tr>
+              <tr>
+                <td>Nível 4 → 5</td>
+                <td>1.500</td>
+              </tr>
+              <tr>
+                <td>Nível 5 → 6</td>
+                <td>3.000</td>
+              </tr>
+              <tr>
+                <td>Nível 6 → 7</td>
+                <td>6.000</td>
+              </tr>
+              <tr>
+                <td>Nível 7 → 8</td>
+                <td>12.000</td>
+              </tr>
+              <tr>
+                <td>Nível 8 → 9</td>
+                <td>25.000</td>
+              </tr>
+              <tr>
+                <td>Nível 9 → 10</td>
+                <td>50.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Slots e desbloqueio</h3>
+          <p>O inventário do pet tem <strong>21 slots</strong>: 9 de itens, 9 de módulos, 1 de capacete, 1 de skin e 1
+            utilitário (comida). Os slots de item e de módulo são liberados conforme o nível.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Slots</th>
+                <th>Índices</th>
+                <th>Desbloqueio</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Itens</td>
+                <td>0–8</td>
+                <td>Nível 0, 1, 2, 3, 4, 5, 6, 8 e 10</td>
+              </tr>
+              <tr>
+                <td>Módulos</td>
+                <td>9–17</td>
+                <td>Nível 0, 1, 2, 3, 4, 5, 6, 8 e 10</td>
+              </tr>
+              <tr>
+                <td>Capacete</td>
+                <td>18</td>
+                <td>Limitado pela proteção (ver abaixo)</td>
+              </tr>
+              <tr>
+                <td>Skin</td>
+                <td>19</td>
+                <td>Sempre disponível</td>
+              </tr>
+              <tr>
+                <td>Utilitário (comida)</td>
+                <td>20</td>
+                <td>Sempre disponível</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Capacete e proteção</h3>
+          <p>O pet só aceita itens equipáveis no slot de <strong>cabeça</strong> (capacetes), e a proteção máxima é
+            limitada pelo nível. Com os valores padrão:</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Nível do pet</th>
+                <th>Proteção máxima</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>0</td>
+                <td>0</td>
+              </tr>
+              <tr>
+                <td>1</td>
+                <td>1</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>2</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>3</td>
+              </tr>
+              <tr>
+                <td>7</td>
+                <td>4</td>
+              </tr>
+              <tr>
+                <td>9+</td>
+                <td>5</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="group-desc">Valores maiores de proteção exigem aumentar o nível máximo e a lista
+            <code>helmetUnlockLevels</code> na configuração.</p>
+        </div>
+      </section>
+
+      <!-- Skins: renderizadas a partir de COMPANION_DATA.sections -->
+      <section id="skins"></section>
+
+      <!-- Módulos: renderizados a partir de COMPANION_DATA.sections -->
+      <section id="modulos"></section>
+
+      <!-- Comandos -->
+      <section id="comandos">
+        <div class="section-title">
+          <i class="fas fa-terminal"></i> COMANDOS
+        </div>
+        <div class="wiki-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Comando</th>
+                <th>Descrição</th>
+              </tr>
+            </thead>
+            <tbody id="command-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Config: renderizado a partir de COMPANION_DATA.config / configCode -->
+      <section id="config" data-config-source="COMPANION_DATA"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="companion-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="companion-render.js"></script>
+  <script src="../global/carousel.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/config-render.js"></script>
+  <script src="../global/accordion.js"></script>
+</body>
+
+</html>

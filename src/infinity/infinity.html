@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinity Nexus — Infinity Nexus Mods</title>
+  <!-- Ícone da página -->
+  <link rel="icon" type="image/png" href="../assets/icon.png">
+  <link rel="apple-touch-icon" href="../assets/icon.png">
+  <!-- Fonte estilo Minecraft (opcional) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@300;400;700&display=swap"
+    rel="stylesheet">
+  <!-- Font Awesome para ícones (opcional) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <script src="../global/theme.js"></script>
+  <!-- Estilos do site -->
+  <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body data-layout-mod="INFINITY_DATA" class="mod-infinity">
+
+  <!-- CABEÇALHO -->
+  <header data-site-header></header>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <div class="wiki-container">
+    <!-- BARRA LATERAL - NAVEGAÇÃO DO MOD -->
+    <aside class="sidebar">
+      <h2><i class="fas fa-book-open" style="margin-right: 8px;"></i> TODOS OS MODS</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="../../Infinity%20Nexus%20Mod%20Wiki.html">
+            <i class="fas fa-arrow-left"></i>
+            <span>Voltar à Wiki</span>
+          </a>
+        </li>
+      </ul>
+
+      <h2 class="sidebar-subtitle">CONTEÚDO DO MOD</h2>
+      <ul class="category-list">
+        <li class="category-item">
+          <a href="#sobre">
+            <i class="fas fa-scroll"></i>
+            <span>Sobre</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#mecanicas">
+            <i class="fas fa-gears"></i>
+            <span>Mecânicas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#pedestais">
+            <i class="fas fa-monument"></i>
+            <span>Pedestais</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#maquinas">
+            <i class="fas fa-industry"></i>
+            <span>Máquinas</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#blocos">
+            <i class="fas fa-cubes"></i>
+            <span>Blocos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#itens">
+            <i class="fas fa-gem"></i>
+            <span>Itens</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#comandos">
+            <i class="fas fa-terminal"></i>
+            <span>Comandos</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#config">
+            <i class="fas fa-sliders"></i>
+            <span>Config</span>
+          </a>
+        </li>
+        <li class="category-item">
+          <a href="#info">
+            <i class="fas fa-circle-info"></i>
+            <span>Informações</span>
+          </a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- ÁREA DE CONTEÚDO -->
+    <main class="content-area">
+      <!-- Banner do mod -->
+      <div class="welcome-banner">
+        <div class="welcome-text">
+          <span class="mod-tag">Principal</span>
+          <h2 class="mod-title">INFINITY NEXUS</h2>
+          <p>O mod principal do Infinity Nexus: máquinas de processamento, geração e automação, orbes de progressão,
+            ferramentas e armaduras de Infinity, materiais em cadeia e o altar do Infusor.</p>
+        </div>
+        <img class="welcome-icon" src="../assets/infinity/logo.png" alt="Infinity Nexus Mod">
+      </div>
+
+      <!-- Sobre o mod -->
+      <section id="sobre">
+        <div class="section-title">
+          <i class="fas fa-scroll"></i> SOBRE O MOD
+        </div>
+        <div class="wiki-card">
+          <h3>Infinity Nexus Mod</h3>
+          <p>O <strong>Infinity Nexus</strong> é o núcleo de conteúdo do servidor. Ele adiciona uma cadeia completa de
+            <strong>metais e materiais</strong> — minérios, brutos, lingotes, pós, chapas, arames, parafusos, varetas,
+            formas e modelos de argila — além de máquinas que transformam esses materiais em componentes, equipamentos
+            e itens de fim de jogo.</p>
+          <p>O progresso passa pelos <strong>componentes</strong> (Redstone, Básico, Reforçado, Lógico, Avançado,
+            Refinado, Integral, Infinity e Ancestral) e pelos <strong>seis orbes de Voxel</strong>, cada um com três
+            estágios. As máquinas aceitam <strong>quatro upgrades</strong>, e a automação por faces permite integrar
+            tudo com hoppers, cabos e pipes.</p>
+          <p>O mod depende do <strong>Infinity Nexus Core</strong> e do <strong>Infinity Nexus Miner</strong>. Esta
+            wiki cobre a versão <strong>7.1.3-26.1.2</strong> para Minecraft <strong>26.1.2</strong> e NeoForge
+            <strong>26.1.2.124</strong>.</p>
+        </div>
+      </section>
+
+      <!-- Galeria de imagens do mod -->
+      <div class="carousel" data-carousel-source="INFINITY_DATA" data-carousel-label="Galeria de imagens do mod"></div>
+
+      <!-- Mecânicas -->
+      <section id="mecanicas">
+        <div class="section-title">
+          <i class="fas fa-gears"></i> MECÂNICAS
+        </div>
+
+        <div class="wiki-card">
+          <h3>Progressão de componentes</h3>
+          <p>O componente define o nível da máquina. Componentes maiores liberam receitas melhores, aumentam a
+            velocidade e permitem instalar mais melhorias. Todos os níveis usam a tag
+            <code>#infinity_nexus_core:up_N</code>.</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Nível</th>
+                <th>Componente</th>
+                <th>Nível</th>
+                <th>Componente</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Redstone</td>
+                <td>6</td>
+                <td>Refinado</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Básico</td>
+                <td>7</td>
+                <td>Integral</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Reforçado</td>
+                <td>8</td>
+                <td>Infinity</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Lógico</td>
+                <td>9</td>
+                <td>Ancestral</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Avançado</td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Energia, velocidade e upgrades</h3>
+          <ul>
+            <li><strong>Tempo de receita</strong>: <code>duração − velocidade×(duração/32) −
+                (nível−1)×(duração/16)</code>, com mínimo de 1 tick.</li>
+            <li><strong>Energia por receita</strong>: <code>(energia da receita + nível×20) / tempo máximo ×
+                (velocidade + 1 + nível)</code>, com 10% de desconto por Ampliação de Força.</li>
+            <li><strong>Quatro slots de upgrade</strong>: Velocidade, Força, Silenciador e Ejetor. O Ejetor adiciona
+              +4 de velocidade e é necessário para enviar itens.</li>
+            <li><strong>Automação por faces</strong>: entradas apenas por cima; saída e entradas pelas laterais e por
+              baixo.</li>
+            <li>O <strong>Pusher</strong> (Ejetor) empurra itens para inventários adjacentes e libera o envio pelos
+              translocadores.</li>
+          </ul>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Orbes de Voxel</h3>
+          <p>São seis tipos de orbe, cada um em três estágios. Use com <strong>Shift + botão direito</strong> para
+            ativar a habilidade; o estágio aparece no tooltip. As habilidades são diferentes por tipo:</p>
+          <table>
+            <thead>
+              <tr>
+                <th>Orbe</th>
+                <th>Efeito principal</th>
+                <th>Escala</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Criatividade</td>
+                <td>Copia e cola estruturas</td>
+                <td>16³ / 64³ / 256³ blocos</td>
+              </tr>
+              <tr>
+                <td>Decoração</td>
+                <td>Substitui blocos expostos usando o bloco da mão secundária</td>
+                <td>Raio 32 / 64 / 128</td>
+              </tr>
+              <tr>
+                <td>Tecnologia</td>
+                <td>Salva, teleporta e retorna; teleporta entidades no estágio 2</td>
+                <td>Por estágio</td>
+              </tr>
+              <tr>
+                <td>Recurso</td>
+                <td>Traz minérios do subsolo para a superfície</td>
+                <td>Raio 5 / 10 / 15</td>
+              </tr>
+              <tr>
+                <td>Mágica</td>
+                <td>Transforma blocos, fertiliza plantas e converte mobs</td>
+                <td>Raio 4 / 8 / 16</td>
+              </tr>
+              <tr>
+                <td>Exploração</td>
+                <td>Voo por Levitação, Visão Noturna, Brilho e Velocidade II</td>
+                <td>10 / 20 / 30 minutos</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>O Orbe de Recurso é consumido ao usar e só funciona no mundo de exploração, no Nether e no End. O Orbe de
+            Exploração também é consumido.</p>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Cadeia de materiais</h3>
+          <ol>
+            <li><strong>Mineração</strong>: minérios de pedra e ardósia dropam brutos. Os minérios de Infinity, chumbo,
+              alumínio, estanho, níquel, prata, zinco e urânio têm variantes de ardósia.</li>
+            <li><strong>Processamento</strong>: use o Smeltery ou a Fabricadora para lingotes; o Triturador produz pós;
+              a Prensa produz chapas; a Fabricadora produz arames, parafusos e varetas.</li>
+            <li><strong>Formas e modelos</strong>: modelos de argila viram formas de ouro, usadas para fundir arame,
+              parafuso, vareta, chapa e grade.</li>
+            <li><strong>Componentes</strong>: circuitos, núcleos solares, plástico, biomassa, matéria e componentes de
+              Infinity alimentam as máquinas e os equipamentos de alto tier.</li>
+          </ol>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Portal de Exploração</h3>
+          <p>Monte o <strong>Bloco de Portal</strong> e ative-o com o <strong>Ativador de Portal</strong> para criar o
+            <strong>Portal de Exploração</strong>. O mundo de exploração é o destino das habilidades do Orbe de Recurso.
+            Use o <strong>Cubo de Voxel</strong> para iniciar a progressão dos orbes.</p>
+        </div>
+
+        <div class="wiki-card">
+          <h3>Automação e logística</h3>
+          <ul>
+            <li>Use <strong>Translocador de Itens</strong> para mover itens com filtro, link de coordenadas e alcance
+              de 100 blocos.</li>
+            <li>Use <strong>Translocador de Energia</strong> como buffer de 1.240.000 FE entre geradores e
+              consumidores.</li>
+            <li>Use <strong>Translocador de Líquido</strong> com buffer de 10.000 mB para integrar tanques e
+              máquinas.</li>
+            <li>O <strong>Colocador de Blocos</strong> automatiza a colocação; o <strong>Depósito</strong> e o
+              <strong>Exibidor</strong> servem para expor itens sem coleta.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- Pedestais: renderizados a partir de INFINITY_DATA.sections -->
+      <section id="pedestais"></section>
+
+      <!-- Máquinas -->
+      <section id="maquinas">
+        <div class="section-title">
+          <i class="fas fa-industry"></i> MÁQUINAS
+        </div>
+
+        <div id="machine-list"></div>
+      </section>
+
+      <!-- Blocos: renderizados a partir de INFINITY_DATA.sections -->
+      <section id="blocos"></section>
+
+      <!-- Itens: renderizados a partir de INFINITY_DATA.sections -->
+      <section id="itens"></section>
+
+      <!-- Comandos -->
+      <section id="comandos">
+        <div class="section-title">
+          <i class="fas fa-terminal"></i> COMANDOS
+        </div>
+        <div class="wiki-card">
+          <table>
+            <thead>
+              <tr>
+                <th>Comando</th>
+                <th>Descrição</th>
+              </tr>
+            </thead>
+            <tbody id="command-rows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Config: renderizado a partir de INFINITY_DATA.config / configCode -->
+      <section id="config" data-config-source="INFINITY_DATA"></section>
+
+      <!-- Informações rápidas -->
+      <section id="info">
+        <div class="section-title">
+          <i class="fas fa-circle-info"></i> INFORMAÇÕES
+        </div>
+        <div class="card-grid" id="info-grid"></div>
+      </section>
+    </main>
+  </div>
+
+  <!-- RODAPÉ -->
+  <footer data-site-footer></footer>
+
+  <script src="infinity-data.js"></script>
+  <script src="../global/render-utils.js"></script>
+  <script src="../global/layout.js"></script>
+  <script src="infinity-render.js"></script>
+  <script src="../global/carousel.js"></script>
+  <script src="../global/entry-hover.js"></script>
+  <script src="../global/config-render.js"></script>
+</body>
+
+</html>
